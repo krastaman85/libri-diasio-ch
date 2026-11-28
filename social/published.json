@@ -2518,6 +2518,30 @@
         "link": "https://www.facebook.com/1706500754452203",
         "ora_utc": "2026-11-28T11:28:48+00:00"
       }
+    },
+    "q37-mazzette": {
+      "instagram": {
+        "media_id": "18084113237430796",
+        "link": "https://www.instagram.com/reel/DgTSYkQhaFB/",
+        "ora_utc": "2026-11-28T22:10:06+00:00"
+      },
+      "facebook": {
+        "post_id": "1784846752580455",
+        "link": "https://www.facebook.com/1784846752580455",
+        "ora_utc": "2026-11-28T22:10:12+00:00"
+      }
+    },
+    "q37s-mazzette": {
+      "instagram": {
+        "media_id": "18019794272755567",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4040656512393836794",
+        "ora_utc": "2026-11-28T22:10:22+00:00"
+      },
+      "facebook": {
+        "post_id": "1822867812330023",
+        "link": "https://www.facebook.com/1822867812330023",
+        "ora_utc": "2026-11-28T22:10:28+00:00"
+      }
     }
   }
 }
