@@ -2556,6 +2556,20 @@
         "modo": "customScheduled",
         "ora_utc": "2026-11-29T10:55:09+00:00"
       }
+    },
+    "asmr6-aritmetica-registratore": {
+      "instagram": {
+        "media_id": "18082017035758692",
+        "link": "https://www.instagram.com/reel/DgVlKJwpYxM/",
+        "ora_utc": "2026-11-29T19:28:28+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1849802472822880",
+        "link": "https://www.facebook.com/1849802472822880",
+        "ora_utc": "2026-11-29T19:28:36+00:00",
+        "commento": "errore"
+      }
     }
   }
 }
