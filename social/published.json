@@ -2570,6 +2570,30 @@
         "ora_utc": "2026-11-29T19:28:36+00:00",
         "commento": "errore"
       }
+    },
+    "q38-antifurto": {
+      "instagram": {
+        "media_id": "17981056157932421",
+        "link": "https://www.instagram.com/reel/DgV3IlxziBr/",
+        "ora_utc": "2026-11-29T22:10:09+00:00"
+      },
+      "facebook": {
+        "post_id": "2202866917107525",
+        "link": "https://www.facebook.com/2202866917107525",
+        "ora_utc": "2026-11-29T22:10:13+00:00"
+      }
+    },
+    "q38s-antifurto": {
+      "instagram": {
+        "media_id": "18127113169898072",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4041381296102949570",
+        "ora_utc": "2026-11-29T22:10:25+00:00"
+      },
+      "facebook": {
+        "post_id": "1206695765639521",
+        "link": "https://www.facebook.com/1206695765639521",
+        "ora_utc": "2026-11-29T22:10:30+00:00"
+      }
     }
   }
 }
