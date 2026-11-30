@@ -2602,6 +2602,20 @@
         "modo": "customScheduled",
         "ora_utc": "2026-11-30T09:56:42+00:00"
       }
+    },
+    "mu13-vn-lyric": {
+      "instagram": {
+        "media_id": "18500207956111851",
+        "link": "https://www.instagram.com/reel/DgXTBzcgbKe/",
+        "ora_utc": "2026-11-30T11:28:37+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1016838610840329",
+        "link": "https://www.facebook.com/1016838610840329",
+        "ora_utc": "2026-11-30T11:28:42+00:00",
+        "commento": "errore"
+      }
     }
   }
 }
