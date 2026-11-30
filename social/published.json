@@ -2594,6 +2594,14 @@
         "link": "https://www.facebook.com/1206695765639521",
         "ora_utc": "2026-11-29T22:10:30+00:00"
       }
+    },
+    "tsu03-sala-ulivo-ventitre": {
+      "tiktok": {
+        "buffer_post_id": "6b0d485bbfa5481484d55cba",
+        "dueAt": "2026-12-01T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-11-30T09:56:42+00:00"
+      }
     }
   }
 }
