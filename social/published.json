@@ -2688,6 +2688,30 @@
         "link": "https://www.facebook.com/1167264909333128",
         "ora_utc": "2026-12-01T18:43:36+00:00"
       }
+    },
+    "q40-cantina": {
+      "instagram": {
+        "media_id": "18105415493381663",
+        "link": "https://www.instagram.com/reel/DgbAuPuzFQU/",
+        "ora_utc": "2026-12-01T22:10:08+00:00"
+      },
+      "facebook": {
+        "post_id": "1693044239079948",
+        "link": "https://www.facebook.com/1693044239079948",
+        "ora_utc": "2026-12-01T22:10:13+00:00"
+      }
+    },
+    "q40s-cantina": {
+      "instagram": {
+        "media_id": "18123630749079104",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4042830847967871012",
+        "ora_utc": "2026-12-01T22:10:24+00:00"
+      },
+      "facebook": {
+        "post_id": "1172853231755127",
+        "link": "https://www.facebook.com/1172853231755127",
+        "ora_utc": "2026-12-01T22:10:30+00:00"
+      }
     }
   }
 }
