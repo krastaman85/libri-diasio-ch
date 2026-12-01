@@ -2640,6 +2640,28 @@
         "link": "https://www.facebook.com/1468896385409916",
         "ora_utc": "2026-11-30T22:10:27+00:00"
       }
+    },
+    "mu14t-vn-alba": {
+      "tiktok": {
+        "buffer_post_id": "6b0ea97084130680c0a1d720",
+        "dueAt": "2026-12-02T19:23:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-01T11:03:11+00:00"
+      },
+      "youtube": {
+        "buffer_post_id": "6b0ea9723e0f4d90993da184",
+        "dueAt": "2026-12-02T19:23:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-01T11:03:11+00:00"
+      }
+    },
+    "tasmr3-aritmetica-lago": {
+      "tiktok": {
+        "buffer_post_id": "6b0ea9713e0f4d90993da0e9",
+        "dueAt": "2026-12-02T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-01T11:03:11+00:00"
+      }
     }
   }
 }
