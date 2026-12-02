@@ -2712,6 +2712,20 @@
         "link": "https://www.facebook.com/1172853231755127",
         "ora_utc": "2026-12-01T22:10:30+00:00"
       }
+    },
+    "mu22t-vn-asmr": {
+      "tiktok": {
+        "buffer_post_id": "6b0ff6067f1c4095fc942d82",
+        "dueAt": "2026-12-03T19:44:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-02T10:42:11+00:00"
+      },
+      "youtube": {
+        "buffer_post_id": "6b0ff6079321515409fc6559",
+        "dueAt": "2026-12-03T19:44:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-02T10:42:11+00:00"
+      }
     }
   }
 }
