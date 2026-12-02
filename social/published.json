@@ -2726,6 +2726,27 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-02T10:42:11+00:00"
       }
+    },
+    "mu14-vn-alba": {
+      "instagram": {
+        "media_id": "18111541622568391",
+        "link": "https://www.instagram.com/reel/DgcbgD1Bexr/",
+        "ora_utc": "2026-12-02T11:18:50+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "30596919043242317",
+        "link": "https://www.facebook.com/30596919043242317",
+        "ora_utc": "2026-12-02T11:18:56+00:00",
+        "commento": "errore"
+      }
+    },
+    "mus14-vn-alba": {
+      "facebook": {
+        "post_id": "1451556813623612",
+        "link": "https://www.facebook.com/1451556813623612",
+        "ora_utc": "2026-12-02T11:19:05+00:00"
+      }
     }
   }
 }
