@@ -2752,6 +2752,30 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4043230351321070479",
         "ora_utc": "2026-12-02T11:24:08+00:00"
       }
+    },
+    "q41-candeggina": {
+      "instagram": {
+        "media_id": "18082730513436492",
+        "link": "https://www.instagram.com/reel/DgdlpJkiDtw/",
+        "ora_utc": "2026-12-02T22:10:08+00:00"
+      },
+      "facebook": {
+        "post_id": "1819599465977814",
+        "link": "https://www.facebook.com/1819599465977814",
+        "ora_utc": "2026-12-02T22:10:13+00:00"
+      }
+    },
+    "q41s-candeggina": {
+      "instagram": {
+        "media_id": "18645008437025363",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4043555625174930735",
+        "ora_utc": "2026-12-02T22:10:22+00:00"
+      },
+      "facebook": {
+        "post_id": "1135733459171540",
+        "link": "https://www.facebook.com/1135733459171540",
+        "ora_utc": "2026-12-02T22:10:27+00:00"
+      }
     }
   }
 }
