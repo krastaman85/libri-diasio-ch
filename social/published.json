@@ -2776,6 +2776,14 @@
         "link": "https://www.facebook.com/1135733459171540",
         "ora_utc": "2026-12-02T22:10:27+00:00"
       }
+    },
+    "tsu04-sala-ulivo-cose-semplici": {
+      "tiktok": {
+        "buffer_post_id": "6b114ec9fb2975e9ec3b2c84",
+        "dueAt": "2026-12-04T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-03T11:13:11+00:00"
+      }
     }
   }
 }
