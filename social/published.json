@@ -2784,6 +2784,32 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-03T11:13:11+00:00"
       }
+    },
+    "mu22-vn-asmr": {
+      "instagram": {
+        "media_id": "17944708485391255",
+        "link": "https://www.instagram.com/reel/Dgfxd-4BE0Q/",
+        "ora_utc": "2026-12-03T18:28:37+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1205234415398358",
+        "link": "https://www.facebook.com/1205234415398358",
+        "ora_utc": "2026-12-03T18:28:44+00:00",
+        "commento": "errore"
+      }
+    },
+    "mus22-vn-asmr": {
+      "instagram": {
+        "media_id": "18039288542895355",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4044168925987207060",
+        "ora_utc": "2026-12-03T18:28:57+00:00"
+      },
+      "facebook": {
+        "post_id": "2196581207600304",
+        "link": "https://www.facebook.com/2196581207600304",
+        "ora_utc": "2026-12-03T18:29:03+00:00"
+      }
     }
   }
 }
