@@ -2810,6 +2810,30 @@
         "link": "https://www.facebook.com/2196581207600304",
         "ora_utc": "2026-12-03T18:29:03+00:00"
       }
+    },
+    "q42-coraggio": {
+      "instagram": {
+        "media_id": "18408668755201961",
+        "link": "https://www.instagram.com/reel/DggKVgfB8o9/",
+        "ora_utc": "2026-12-03T22:10:08+00:00"
+      },
+      "facebook": {
+        "post_id": "2233992577535285",
+        "link": "https://www.facebook.com/2233992577535285",
+        "ora_utc": "2026-12-03T22:10:13+00:00"
+      }
+    },
+    "q42s-coraggio": {
+      "instagram": {
+        "media_id": "18106237874638224",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4044280400075951512",
+        "ora_utc": "2026-12-03T22:10:25+00:00"
+      },
+      "facebook": {
+        "post_id": "1190278550095368",
+        "link": "https://www.facebook.com/1190278550095368",
+        "ora_utc": "2026-12-03T22:10:31+00:00"
+      }
     }
   }
 }
