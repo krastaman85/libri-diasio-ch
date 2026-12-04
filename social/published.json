@@ -2860,6 +2860,30 @@
         "link": "https://www.facebook.com/1170550758998722",
         "ora_utc": "2026-12-04T17:24:40+00:00"
       }
+    },
+    "q43-parquet": {
+      "instagram": {
+        "media_id": "18111299755973026",
+        "link": "https://www.instagram.com/reel/DgivOd8K6D-/",
+        "ora_utc": "2026-12-04T22:10:09+00:00"
+      },
+      "facebook": {
+        "post_id": "1678044117438610",
+        "link": "https://www.facebook.com/1678044117438610",
+        "ora_utc": "2026-12-04T22:10:14+00:00"
+      }
+    },
+    "q43s-parquet": {
+      "instagram": {
+        "media_id": "17910861453671889",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4045005184765077654",
+        "ora_utc": "2026-12-04T22:10:25+00:00"
+      },
+      "facebook": {
+        "post_id": "2250253148888969",
+        "link": "https://www.facebook.com/2250253148888969",
+        "ora_utc": "2026-12-04T22:10:31+00:00"
+      }
     }
   }
 }
