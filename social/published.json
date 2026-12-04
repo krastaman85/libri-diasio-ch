@@ -2834,6 +2834,32 @@
         "link": "https://www.facebook.com/1190278550095368",
         "ora_utc": "2026-12-03T22:10:31+00:00"
       }
+    },
+    "pb4-bug-puntata-4": {
+      "instagram": {
+        "media_id": "18110698433527980",
+        "link": "https://www.instagram.com/p/DgiO63HHDP3/",
+        "ora_utc": "2026-12-04T17:24:02+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122125228557500199",
+        "link": "https://www.facebook.com/1377129402146055_122125228557500199",
+        "ora_utc": "2026-12-04T17:24:24+00:00",
+        "commento": "errore"
+      }
+    },
+    "pbs4-bug-puntata-4": {
+      "instagram": {
+        "media_id": "18112753736248498",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4044861323595245538",
+        "ora_utc": "2026-12-04T17:24:35+00:00"
+      },
+      "facebook": {
+        "post_id": "1170550758998722",
+        "link": "https://www.facebook.com/1170550758998722",
+        "ora_utc": "2026-12-04T17:24:40+00:00"
+      }
     }
   }
 }
