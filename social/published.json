@@ -2892,6 +2892,32 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-05T11:02:57+00:00"
       }
+    },
+    "mu15-qm-album": {
+      "instagram": {
+        "media_id": "17913465363599016",
+        "link": "https://www.instagram.com/p/DgkMz0-FkRT/",
+        "ora_utc": "2026-12-05T11:44:04+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122125380915500199",
+        "link": "https://www.facebook.com/1377129402146055_122125380915500199",
+        "ora_utc": "2026-12-05T11:44:19+00:00",
+        "commento": "errore"
+      }
+    },
+    "mus15-qm-album": {
+      "instagram": {
+        "media_id": "18118888421274779",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4045414923412875400",
+        "ora_utc": "2026-12-05T11:44:27+00:00"
+      },
+      "facebook": {
+        "post_id": "1848876572695475",
+        "link": "https://www.facebook.com/1848876572695475",
+        "ora_utc": "2026-12-05T11:44:31+00:00"
+      }
     }
   }
 }
