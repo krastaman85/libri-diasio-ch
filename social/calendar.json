@@ -2870,7 +2870,10 @@
       "tipo": "storia",
       "quando": "2026-12-06T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q45-preda.jpg"
+      "immagine": "social/img/story/q45-preda.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "s10-bug-non-ancora",
@@ -2879,7 +2882,10 @@
       "segmento": "Storia · Lettori noir",
       "immagine": "social/img/story/s10-bug-non-ancora.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mt5-certificato-grotto",
@@ -2897,7 +2903,10 @@
       "tipo": "storia",
       "quando": "2026-12-07T18:41",
       "segmento": "Storia · Moduli (highlight Moduli)",
-      "immagine": "social/img/story/mts5-certificato-grotto.jpg"
+      "immagine": "social/img/story/mts5-certificato-grotto.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q46-dettagli",
@@ -2915,7 +2924,10 @@
       "tipo": "storia",
       "quando": "2026-12-07T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q46-dettagli.jpg"
+      "immagine": "social/img/story/q46-dettagli.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "s09-oblio-mercato",
@@ -2924,7 +2936,10 @@
       "segmento": "Storia · Satira",
       "immagine": "social/img/story/s09-oblio-mercato.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "pb5-bug-puntata-5",
@@ -2962,7 +2977,10 @@
       "tipo": "storia",
       "quando": "2026-12-08T19:49",
       "segmento": "Storia · La puntata (highlight La puntata)",
-      "immagine": "social/img/story/pbs5-bug-puntata-5.jpg"
+      "immagine": "social/img/story/pbs5-bug-puntata-5.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q47-noir",
@@ -2980,7 +2998,10 @@
       "tipo": "storia",
       "quando": "2026-12-08T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q47-noir.jpg"
+      "immagine": "social/img/story/q47-noir.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "n09-bug-alma",
@@ -3045,7 +3066,10 @@
       "tipo": "storia",
       "quando": "2026-12-09T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q48-nord.jpg"
+      "immagine": "social/img/story/q48-nord.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mt6-accettazione-nebbia",
@@ -3063,7 +3087,10 @@
       "tipo": "storia",
       "quando": "2026-12-10T12:44",
       "segmento": "Storia · Moduli (highlight Moduli)",
-      "immagine": "social/img/story/mts6-accettazione-nebbia.jpg"
+      "immagine": "social/img/story/mts6-accettazione-nebbia.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d01-oblio-sei-minuti",
@@ -3103,7 +3130,10 @@
       "tipo": "storia",
       "quando": "2026-12-10T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q49-rovine.jpg"
+      "immagine": "social/img/story/q49-rovine.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "pb6-bug-puntata-6",
@@ -3129,7 +3159,10 @@
       "tipo": "storia",
       "quando": "2026-12-11T18:36",
       "segmento": "Storia · La puntata (highlight La puntata)",
-      "immagine": "social/img/story/pbs6-bug-puntata-6.jpg"
+      "immagine": "social/img/story/pbs6-bug-puntata-6.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q50-gentilezza",
@@ -3147,7 +3180,10 @@
       "tipo": "storia",
       "quando": "2026-12-11T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q50-gentilezza.jpg"
+      "immagine": "social/img/story/q50-gentilezza.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu17-qm-prologo",
@@ -3166,7 +3202,10 @@
       "tipo": "storia",
       "quando": "2026-12-12T12:12",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus17-qm-prologo.jpg"
+      "immagine": "social/img/story/mus17-qm-prologo.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "n28-oblio-strano",
@@ -3232,7 +3271,10 @@
       "tipo": "storia",
       "quando": "2026-12-12T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q51-avvocati.jpg"
+      "immagine": "social/img/story/q51-avvocati.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu16-qm-sipario",
@@ -3251,7 +3293,10 @@
       "tipo": "storia",
       "quando": "2026-12-13T12:20",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus16-qm-sipario.jpg"
+      "immagine": "social/img/story/mus16-qm-sipario.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "r19-oblio-brescia",
@@ -3299,7 +3344,10 @@
       "tipo": "storia",
       "quando": "2026-12-13T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q52-ceresio.jpg"
+      "immagine": "social/img/story/q52-ceresio.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "x03-aritmetica-sala-lago",
@@ -3328,7 +3376,10 @@
       "tipo": "storia",
       "quando": "2026-12-14T18:22",
       "segmento": "Storia · Moduli (highlight Moduli)",
-      "immagine": "social/img/story/mts7-listino-scuse.jpg"
+      "immagine": "social/img/story/mts7-listino-scuse.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q53-verbi",
@@ -3346,7 +3397,10 @@
       "tipo": "storia",
       "quando": "2026-12-14T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q53-verbi.jpg"
+      "immagine": "social/img/story/q53-verbi.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "pb7-bug-puntata-7",
@@ -3373,7 +3427,10 @@
       "tipo": "storia",
       "quando": "2026-12-15T19:30",
       "segmento": "Storia · La puntata (highlight La puntata)",
-      "immagine": "social/img/story/pbs7-bug-puntata-7.jpg"
+      "immagine": "social/img/story/pbs7-bug-puntata-7.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q54-diffidenza",
@@ -3391,7 +3448,10 @@
       "tipo": "storia",
       "quando": "2026-12-15T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q54-diffidenza.jpg"
+      "immagine": "social/img/story/q54-diffidenza.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "x07-vuoto-predefinito",
@@ -3401,7 +3461,9 @@
       "alt": "Citazione su fondo scuro con l’impronta di Vuoto a rendere: «Riservato è il valore predefinito: non offende nessuno e non si può smentire.»",
       "didascalia": "Nel modulo di commemorazione c’è una casella per tutto. Anche per non dire niente.\n\nVuoto a rendere è su Amazon Kindle: link in bio. Anche in cartaceo.\nIncluso in Kindle Unlimited. L’inizio è gratis su libri.diasio.ch.\n\n#Satira #CommediaNera #ConsigliDiLettura #IoLeggo #SvizzeraItaliana",
       "didascalia_fb": "Nel modulo di commemorazione c’è una casella per tutto. Anche per non dire niente.\n\nVuoto a rendere su Amazon Kindle: https://www.amazon.it/dp/B0HM4HFK34\nCartaceo: https://www.amazon.it/dp/B0HMFNKKJ2\nIncluso in Kindle Unlimited.\nL’inizio è gratis, in PDF o EPUB, senza iscrizione: https://libri.diasio.ch/vuoto/\n\n#RomanzoSatirico #LettureDivertenti #Ironia #Satira #IoLeggo #EditoriaItaliana #ScrittoriEmergenti #SvizzeraItaliana #CulturaTicino #BookstagramSvizzera",
-      "commento": "Casella «non dire niente»: la più barrata in assoluto."
+      "commento": "Casella «non dire niente»: la più barrata in assoluto.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): grafica, copertura media 24"
     },
     {
       "id": "q55-zerbino",
@@ -3419,7 +3481,10 @@
       "tipo": "storia",
       "quando": "2026-12-16T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q55-zerbino.jpg"
+      "immagine": "social/img/story/q55-zerbino.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d05-bug-istruttiva",
@@ -3429,7 +3494,9 @@
       "alt": "Dialogo su fondo scuro: «Bella serata, no?» «Molto istruttiva.» Il Bug della Trasparenza.",
       "didascalia": "Il portiere e la giornalista, nell’atrio, dopo la serata in cui il condominio ha scoperto l’app. Nessuno dei due dice quello che pensa.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: link in bio.\nIl romanzo completo è su Amazon Kindle: link in bio.\nIncluso in Kindle Unlimited.\n\n#ThrillerItaliano #GialloItaliano #BookstagramItalia #IoLeggo #ScrittoriSvizzeri",
       "didascalia_fb": "Il portiere e la giornalista, nell’atrio, dopo la serata in cui il condominio ha scoperto l’app. Nessuno dei due dice quello che pensa.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: https://libri.diasio.ch/\nIl romanzo completo è su Amazon Kindle: https://www.amazon.it/dp/B0HLN2VSJP\nIncluso in Kindle Unlimited.\n\n#NoirItaliano #GialloItaliano #AltaTensione #RomanzoNoir #ConsigliDiLettura #BookstagramItalia #IoLeggo #SvizzeraItaliana #BookstagramSvizzera #Ticino",
-      "commento": "Il portiere sa tutto, la giornalista vuole sapere tutto. Nessuno dei due lo ammette."
+      "commento": "Il portiere sa tutto, la giornalista vuole sapere tutto. Nessuno dei due lo ammette.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): grafica, copertura media 24"
     },
     {
       "id": "n31-oblio-regolamento",
@@ -3458,7 +3525,10 @@
       "tipo": "storia",
       "quando": "2026-12-17T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q56-preventivo.jpg"
+      "immagine": "social/img/story/q56-preventivo.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "pb8-bug-puntata-8",
@@ -3486,7 +3556,10 @@
       "tipo": "storia",
       "quando": "2026-12-18T18:17",
       "segmento": "Storia · La puntata (highlight La puntata)",
-      "immagine": "social/img/story/pbs8-bug-puntata-8.jpg"
+      "immagine": "social/img/story/pbs8-bug-puntata-8.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q57-curiosita",
@@ -3504,7 +3577,10 @@
       "tipo": "storia",
       "quando": "2026-12-18T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q57-curiosita.jpg"
+      "immagine": "social/img/story/q57-curiosita.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "c06-natale-albero",
@@ -3521,7 +3597,9 @@
       "alt": "Carosello di cinque slide: un regalo che non costa niente, le copertine dei quattro romanzi, i formati PDF ed EPUB, gli auguri di buone feste e l’invito a leggere l’inizio di ognuno.",
       "didascalia": "Se cerchi qualcosa da leggere nelle sere di festa: l’inizio di ognuno dei quattro romanzi è gratis, in PDF o EPUB (va bene anche su Kindle). Nessuna iscrizione.\nSe conosci qualcuno che ama noir, thriller o satira, basta girargli il link.\nTutti gli inizi gratis: link in bio.\nI quattro romanzi sono su Amazon Kindle (link in bio), inclusi in Kindle Unlimited.\n\n#ThrillerPsicologico #LetteraturaNoir #BookstagramItalia #EditoriaItaliana #CulturaTicino",
       "didascalia_fb": "Se cerchi qualcosa da leggere nelle sere di festa: l’inizio di ognuno dei quattro romanzi è gratis, in PDF o EPUB (va bene anche su Kindle). Nessuna iscrizione.\nSe conosci qualcuno che ama noir, thriller o satira, basta girargli il link.\nTutti gli inizi gratis: https://libri.diasio.ch/\n\nI quattro romanzi su Amazon Kindle, inclusi in Kindle Unlimited:\nVuoto a rendere: https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso: https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza: https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio: https://www.amazon.it/dp/B0HLMKWJZ5\n\n#ThrillerPsicologico #ThrillerItaliano #NoirItaliano #RomanzoNoir #IoLeggo #LibriDaLeggere #EditoriaItaliana #BookstagramSvizzera #ScrittoriSvizzeri #Ticino",
-      "commento": "Un regalo che non si incarta: l'inizio di un romanzo, girato a chi legge di notte."
+      "commento": "Un regalo che non si incarta: l'inizio di un romanzo, girato a chi legge di notte.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): immagine con «Puntata 1 gratis», superata"
     },
     {
       "id": "d02-oblio-fascicolo",
@@ -3550,7 +3628,10 @@
       "tipo": "storia",
       "quando": "2026-12-19T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q58-palme.jpg"
+      "immagine": "social/img/story/q58-palme.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu19-qm-labora",
@@ -3569,7 +3650,10 @@
       "tipo": "storia",
       "quando": "2026-12-20T12:32",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus19-qm-labora.jpg"
+      "immagine": "social/img/story/mus19-qm-labora.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu19t-qm-labora",
@@ -3605,7 +3689,10 @@
       "tipo": "storia",
       "quando": "2026-12-20T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q59-siepe.jpg"
+      "immagine": "social/img/story/q59-siepe.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "s12-feste",
@@ -3614,7 +3701,10 @@
       "segmento": "Storia · Feste",
       "immagine": "social/img/story/s12-feste.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "vn1-vuoto-wifi",
@@ -3643,7 +3733,10 @@
       "tipo": "storia",
       "quando": "2026-12-21T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q60-ipocrisia.jpg"
+      "immagine": "social/img/story/q60-ipocrisia.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "t06-feste",
@@ -3654,7 +3747,9 @@
       "quando": "2026-12-22T12:33",
       "segmento": "Testo · Feste",
       "didascalia": "Per le sere di festa, quattro romanzi brevi che si leggono in una o due serate. L’inizio di ognuno è gratis in PDF o EPUB, senza iscrizione: https://libri.diasio.ch/\n\nSu Amazon Kindle:\nVuoto a rendere (satira): https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso (noir dinastico): https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza (noir sociale): https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio (thriller psicologico): https://www.amazon.it/dp/B0HLMKWJZ5\nTutti inclusi in Kindle Unlimited.\nVuoto a rendere esiste anche in copertina flessibile: https://www.amazon.it/dp/B0HMFNKKJ2\n\n#ThrillerPsicologico #NoirItaliano #RomanzoNoir #LibriThriller #LibriDaLeggere #ConsigliDiLettura #ScrittoriEmergenti #BookstagramSvizzera #SvizzeraItaliana #Ticino",
-      "link": "https://libri.diasio.ch/"
+      "link": "https://libri.diasio.ch/",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): post di testo solo Facebook"
     },
     {
       "id": "n13-oblio-ricordo-non-suo",
@@ -3691,7 +3786,10 @@
       "tipo": "storia",
       "quando": "2026-12-22T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q61-timbro.jpg"
+      "immagine": "social/img/story/q61-timbro.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "x08-vuoto-puntualita",
@@ -3712,7 +3810,7 @@
       "miniatura_ms": 14500,
       "didascalia": "La prima riga de L’Aritmetica del Consenso, letta ad alta voce: quanto costava un ministro.\n\nL’Aritmetica del Consenso è su Amazon Kindle: link in bio.\nIncluso in Kindle Unlimited. L’inizio è gratis su libri.diasio.ch.\nVideo, voce e suono creati con l’IA.\n\n#NoirItaliano #LetteraturaNoir #BookstagramItalia #ScrittoriItaliani #Ticino",
       "didascalia_fb": "La prima riga de L’Aritmetica del Consenso, letta ad alta voce: quanto costava un ministro.\n\nL’Aritmetica del Consenso su Amazon Kindle: https://www.amazon.it/dp/B0HM3Y19B6\nIncluso in Kindle Unlimited.\nL’inizio è gratis, in PDF o EPUB, senza iscrizione: https://libri.diasio.ch/aritmetica/\nVideo, voce e suono creati con l’IA.\n\n#NoirItaliano #RomanzoNoir #LetteraturaNoir #GialloItaliano #BookstagramItalia #ConsigliDiLettura #ScrittoriItaliani #Ticino #SvizzeraItaliana #CulturaTicino",
-      "quando": "2026-12-23T19:36",
+      "quando": "2026-12-23T19:41",
       "commento": "Meno di quanto costa oggi un buon avvocato: questa è la prima riga. Il resto alza il prezzo."
     },
     {
@@ -3731,7 +3829,10 @@
       "tipo": "storia",
       "quando": "2026-12-23T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q62-granito.jpg"
+      "immagine": "social/img/story/q62-granito.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d07-buone-feste",
@@ -3740,7 +3841,9 @@
       "immagine": "social/img/d07-buone-feste.jpg",
       "alt": "Grafica scura con la scritta «Buone feste. Una storia da leggere una sera alla volta. L’inizio è gratis.»",
       "didascalia": "Buone feste a chi legge, a chi commenta e a chi è arrivato da poco. Se avete una sera libera, l’inizio dei quattro romanzi vi aspetta: gratis, in PDF o EPUB, senza iscrizione.\nGli inizi gratis: link in bio.\nI quattro romanzi sono su Amazon Kindle (link in bio), inclusi in Kindle Unlimited.\n\n#ThrillerItaliano #RomanzoNoir #LibriDaLeggere #EditoriaItaliana #CulturaTicino",
-      "didascalia_fb": "Buone feste a chi legge, a chi commenta e a chi è arrivato da poco. Se avete una sera libera, l’inizio dei quattro romanzi vi aspetta: gratis, in PDF o EPUB, senza iscrizione.\nGli inizi gratis: https://libri.diasio.ch/\n\nI quattro romanzi su Amazon Kindle, inclusi in Kindle Unlimited:\nVuoto a rendere: https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso: https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza: https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio: https://www.amazon.it/dp/B0HLMKWJZ5\n\n#ThrillerItaliano #ThrillerPsicologico #LetteraturaNoir #LibriThriller #BookstagramItalia #IoLeggo #EditoriaItaliana #CulturaTicino #SvizzeraItaliana #BookstagramSvizzera"
+      "didascalia_fb": "Buone feste a chi legge, a chi commenta e a chi è arrivato da poco. Se avete una sera libera, l’inizio dei quattro romanzi vi aspetta: gratis, in PDF o EPUB, senza iscrizione.\nGli inizi gratis: https://libri.diasio.ch/\n\nI quattro romanzi su Amazon Kindle, inclusi in Kindle Unlimited:\nVuoto a rendere: https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso: https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza: https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio: https://www.amazon.it/dp/B0HLMKWJZ5\n\n#ThrillerItaliano #ThrillerPsicologico #LetteraturaNoir #LibriThriller #BookstagramItalia #IoLeggo #EditoriaItaliana #CulturaTicino #SvizzeraItaliana #BookstagramSvizzera",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): immagine con «Puntata 1 gratis», superata"
     },
     {
       "id": "s03-oblio-cugino",
@@ -3749,7 +3852,10 @@
       "segmento": "Storia · Satira aziendale",
       "immagine": "social/img/story/s03-oblio-cugino.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q63-immobili",
@@ -3767,7 +3873,10 @@
       "tipo": "storia",
       "quando": "2026-12-24T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q63-immobili.jpg"
+      "immagine": "social/img/story/q63-immobili.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "c03-oblio-pettine",
@@ -3786,7 +3895,9 @@
       "alt": "Carosello di sette slide su fondo scuro: come funziona il Pettine, il controllo semestrale della memoria, la Certificazione di Vuoto, il Reset e la frase finale di Dora Calvi. L’Economia dell’Oblio.",
       "didascalia": "Il Pettine è il controllo semestrale obbligatorio per chi lavora con i ricordi degli altri. Se trovano tracce, ti resettano.\nPer chi ama le distopie che sembrano a un passo da noi. Scorri fino all’ultima frase.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: link in bio.\nOra su Amazon Kindle. Link in bio.\nIncluso in Kindle Unlimited.\n\n#ThrillerItaliano #ThrillerPsicologico #LibriDaLeggere #IoLeggo #CulturaTicino",
       "didascalia_fb": "Il Pettine è il controllo semestrale obbligatorio per chi lavora con i ricordi degli altri. Se trovano tracce, ti resettano.\nPer chi ama le distopie che sembrano a un passo da noi. Scorri fino all’ultima frase.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: https://libri.diasio.ch/\nOra su Amazon Kindle: https://www.amazon.it/dp/B0HLMKWJZ5\nIncluso in Kindle Unlimited.\n\n#ThrillerItaliano #ThrillerPsicologico #AltaTensione #NoirItaliano #BookstagramItalia #LibriDaLeggere #ScrittoriItaliani #Ticino #CulturaTicino #BookstagramSvizzera",
-      "commento": "Il Pettine passa ogni sei mesi. Tu cosa nasconderesti, nei ricordi degli altri?"
+      "commento": "Il Pettine passa ogni sei mesi. Tu cosa nasconderesti, nei ricordi degli altri?",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): carosello, copertura media 20"
     },
     {
       "id": "q64-cugini",
@@ -3804,7 +3915,10 @@
       "tipo": "storia",
       "quando": "2026-12-25T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q64-cugini.jpg"
+      "immagine": "social/img/story/q64-cugini.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "s11-newsletter",
@@ -3813,7 +3927,10 @@
       "segmento": "Storia · Newsletter",
       "immagine": "social/img/story/s11-newsletter.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu20-qm-cielo",
@@ -3832,7 +3949,10 @@
       "tipo": "storia",
       "quando": "2026-12-26T12:36",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus20-qm-cielo.jpg"
+      "immagine": "social/img/story/mus20-qm-cielo.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "sx2-aritmetica-lago",
@@ -3841,7 +3961,10 @@
       "segmento": "Storia · L’Aritmetica del Consenso",
       "immagine": "social/img/story/sx2-aritmetica-lago.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu20t-qm-cielo",
@@ -3877,7 +4000,10 @@
       "tipo": "storia",
       "quando": "2026-12-26T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q65-tradurti.jpg"
+      "immagine": "social/img/story/q65-tradurti.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "c04-tre-passi",
@@ -3895,7 +4021,9 @@
       "alt": "Carosello di sei slide: come leggere gratis la Puntata 1 in tre passi (aprire libri.diasio.ch, scegliere il romanzo, scaricare PDF o EPUB) e la newsletter facoltativa.",
       "didascalia": "Come leggere l’inizio gratis in tre passi, per chi arriva adesso: si scarica, si legge, e se piace si decide se continuare.\nVale per tutti e quattro i romanzi: PDF o EPUB, senza iscrizione.\nGli inizi gratis: link in bio.\nI quattro romanzi sono su Amazon Kindle (link in bio), inclusi in Kindle Unlimited.\n\n#ThrillerItaliano #NoirItaliano #IoLeggo #ScrittoriEmergenti #LeggereInSvizzera",
       "didascalia_fb": "Come leggere l’inizio gratis in tre passi, per chi arriva adesso: si scarica, si legge, e se piace si decide se continuare.\nVale per tutti e quattro i romanzi: PDF o EPUB, senza iscrizione.\nGli inizi gratis: https://libri.diasio.ch/\n\nI quattro romanzi su Amazon Kindle, inclusi in Kindle Unlimited:\nVuoto a rendere: https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso: https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza: https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio: https://www.amazon.it/dp/B0HLMKWJZ5\n\n#NoirItaliano #LibriThriller #LetteraturaNoir #ThrillerItaliano #BookstagramItalia #ConsigliDiLettura #ScrittoriEmergenti #SvizzeraItaliana #Ticino #BookstagramSvizzera",
-      "commento": "Tre passi: scarichi, leggi, decidi. Il quarto lo fa la storia."
+      "commento": "Tre passi: scarichi, leggi, decidi. Il quarto lo fa la storia.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): immagine con «Puntata 1 gratis», superata"
     },
     {
       "id": "d04-oblio-pieghe",
@@ -3924,7 +4052,10 @@
       "tipo": "storia",
       "quando": "2026-12-27T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q66-adulterio.jpg"
+      "immagine": "social/img/story/q66-adulterio.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "r23-oblio-cara",
@@ -3953,7 +4084,10 @@
       "tipo": "storia",
       "quando": "2026-12-28T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q67-condominio.jpg"
+      "immagine": "social/img/story/q67-condominio.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d08-bug-nel-dubbio",
@@ -3963,7 +4097,9 @@
       "alt": "Citazione su fondo ambra: «Non seppe dire, quella notte, se fosse Alma o Marco Ferretti.» Il Bug della Trasparenza.",
       "didascalia": "L’ultima riga della Puntata 1 de Il Bug della Trasparenza. Da lì in poi, ogni puntata è una sera in più nel palazzo.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: link in bio.\nIl romanzo completo è su Amazon Kindle: link in bio.\nIncluso in Kindle Unlimited.\n\n#NoirItaliano #LetteraturaNoir #ConsigliDiLettura #IoLeggo #ScrittoriSvizzeri",
       "didascalia_fb": "L’ultima riga della Puntata 1 de Il Bug della Trasparenza. Da lì in poi, ogni puntata è una sera in più nel palazzo.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: https://libri.diasio.ch/\nIl romanzo completo è su Amazon Kindle: https://www.amazon.it/dp/B0HLN2VSJP\nIncluso in Kindle Unlimited.\n\n#NoirItaliano #AltaTensione #GialloItaliano #LetteraturaNoir #ConsigliDiLettura #BookstagramItalia #ScrittoriItaliani #LeggereInSvizzera #SvizzeraItaliana #ScrittoriSvizzeri",
-      "commento": "Alma o Marco Ferretti? La Puntata 1 finisce lì, e non per caso."
+      "commento": "Alma o Marco Ferretti? La Puntata 1 finisce lì, e non per caso.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): grafica, copertura media 24"
     },
     {
       "id": "q68-rustico",
@@ -3981,14 +4117,20 @@
       "tipo": "storia",
       "quando": "2026-12-29T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q68-rustico.jpg"
+      "immagine": "social/img/story/q68-rustico.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "sx1-vuoto-regolamento",
       "tipo": "storia",
       "quando": "2026-12-30T12:40",
       "segmento": "Storia · Vuoto a rendere",
-      "immagine": "social/img/story/sx1-vuoto-regolamento.jpg"
+      "immagine": "social/img/story/sx1-vuoto-regolamento.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "s13-oblio-innocente",
@@ -3997,7 +4139,10 @@
       "segmento": "Storia · Lettori thriller",
       "immagine": "social/img/story/s13-oblio-innocente.jpg",
       "sospeso": true,
-      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare"
+      "nota": "piano D.IAsio 3/11/2026: fuori schema, da ricollocare",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "asmr5-vuoto-timbro",
@@ -4040,7 +4185,10 @@
       "tipo": "storia",
       "quando": "2026-12-30T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q69-salotto.jpg"
+      "immagine": "social/img/story/q69-salotto.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d09-buon-anno",
@@ -4067,7 +4215,10 @@
       "tipo": "storia",
       "quando": "2026-12-31T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q70-balcone.jpg"
+      "immagine": "social/img/story/q70-balcone.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "x04-aritmetica-due-mani",
@@ -4084,7 +4235,9 @@
       "alt": "Carosello di cinque slide su fondo verde scuro: il ghostwriter ha due mani, tre frasi dalla Puntata 1 de L’Aritmetica del Consenso e la copertina con il pulsante Amazon Kindle.",
       "didascalia": "Una penna per la versione ufficiale, un registratore per tutto il resto. Scorri: tre frasi dalla Puntata 1.\n\nL’Aritmetica del Consenso è su Amazon Kindle: link in bio.\nIncluso in Kindle Unlimited. L’inizio è gratis su libri.diasio.ch.\n\n#NoirItaliano #LetteraturaNoir #BookstagramItalia #ScrittoriItaliani #Ticino",
       "didascalia_fb": "Una penna per la versione ufficiale, un registratore per tutto il resto. Scorri: tre frasi dalla Puntata 1.\n\nL’Aritmetica del Consenso su Amazon Kindle: https://www.amazon.it/dp/B0HM3Y19B6\nIncluso in Kindle Unlimited.\nL’inizio è gratis, in PDF o EPUB, senza iscrizione: https://libri.diasio.ch/aritmetica/\n\n#NoirItaliano #RomanzoNoir #LetteraturaNoir #GialloItaliano #BookstagramItalia #ConsigliDiLettura #ScrittoriItaliani #Ticino #SvizzeraItaliana #CulturaTicino",
-      "commento": "Una penna mente in bella copia. Il registratore no: per questo nessuno lo guarda."
+      "commento": "Una penna mente in bella copia. Il registratore no: per questo nessuno lo guarda.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): carosello, copertura media 20"
     },
     {
       "id": "q71-pianura",
@@ -4102,7 +4255,10 @@
       "tipo": "storia",
       "quando": "2027-01-01T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q71-pianura.jpg"
+      "immagine": "social/img/story/q71-pianura.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "d06-oblio-regolatevi",
@@ -4112,7 +4268,9 @@
       "alt": "Citazione su fondo ambra: «Quello che vi racconto lo racconto io. Regolatevi di conseguenza.» L’Economia dell’Oblio.",
       "didascalia": "Una narratrice che ti avvisa subito: la storia è la sua versione. Regolati di conseguenza.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: link in bio.\nDisponibile su Amazon Kindle (link in bio).\nIncluso in Kindle Unlimited.\n\n#ThrillerItaliano #ThrillerPsicologico #BookstagramItalia #ScrittoriItaliani #Ticino",
       "didascalia_fb": "Una narratrice che ti avvisa subito: la storia è la sua versione. Regolati di conseguenza.\nL’inizio di ogni romanzo è gratis in PDF ed EPUB, senza iscrizione: https://libri.diasio.ch/\nDisponibile su Amazon Kindle: https://www.amazon.it/dp/B0HLMKWJZ5\nIncluso in Kindle Unlimited.\n\n#LibriThriller #ThrillerItaliano #ThrillerPsicologico #AltaTensione #LibriDaLeggere #ConsigliDiLettura #ScrittoriItaliani #SvizzeraItaliana #BookstagramSvizzera #LeggereInSvizzera",
-      "commento": "Una narratrice che si dichiara di parte. Almeno lei avvisa."
+      "commento": "Una narratrice che si dichiara di parte. Almeno lei avvisa.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): grafica, copertura media 24"
     },
     {
       "id": "q72-corridoio",
@@ -4130,7 +4288,10 @@
       "tipo": "storia",
       "quando": "2027-01-02T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q72-corridoio.jpg"
+      "immagine": "social/img/story/q72-corridoio.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu18-qm-maestro",
@@ -4149,7 +4310,10 @@
       "tipo": "storia",
       "quando": "2027-01-03T12:39",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus18-qm-maestro.jpg"
+      "immagine": "social/img/story/mus18-qm-maestro.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu18t-qm-maestro",
@@ -4185,7 +4349,10 @@
       "tipo": "storia",
       "quando": "2027-01-03T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q73-bilinguismo.jpg"
+      "immagine": "social/img/story/q73-bilinguismo.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mt8-ricevuta-ascensore",
@@ -4203,7 +4370,10 @@
       "tipo": "storia",
       "quando": "2027-01-04T18:25",
       "segmento": "Storia · Moduli (highlight Moduli)",
-      "immagine": "social/img/story/mts8-ricevuta-ascensore.jpg"
+      "immagine": "social/img/story/mts8-ricevuta-ascensore.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "q74-solitudine",
@@ -4221,7 +4391,10 @@
       "tipo": "storia",
       "quando": "2027-01-04T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q74-solitudine.jpg"
+      "immagine": "social/img/story/q74-solitudine.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "asmr3-aritmetica-lago",
@@ -4264,7 +4437,10 @@
       "tipo": "storia",
       "quando": "2027-01-05T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q75-parcheggio.jpg"
+      "immagine": "social/img/story/q75-parcheggio.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "n15-oblio-otto-milioni",
@@ -4274,7 +4450,9 @@
       "alt": "Citazione su fondo scuro: «Ci hanno speso otto milioni. Io, per la cronaca, ho fatto il provino da comparsa e non mi hanno presa: troppo poco sollevata.» Dora Calvi, sullo spot di Levia. L’Economia dell’Oblio.",
       "didascalia": "Otto milioni per lo spot di un’azienda che toglie il dolore. E una comparsa scartata perché troppo poco sollevata.\nCosì Dora Calvi, tecnica estrattiva, ci presenta il mondo de L’Economia dell’Oblio. Puntata 1.\nOra su Amazon Kindle. Link in bio.\nIncluso in Kindle Unlimited.\n\n#ThrillerPsicologico #Satira #LibriDaLeggere #EditoriaItaliana #SvizzeraItaliana",
       "didascalia_fb": "Otto milioni per lo spot di un’azienda che toglie il dolore. E una comparsa scartata perché troppo poco sollevata.\nCosì Dora Calvi, tecnica estrattiva, ci presenta il mondo de L’Economia dell’Oblio. Puntata 1.\n\nDisponibile su Amazon Kindle: https://www.amazon.it/dp/B0HLMKWJZ5\nIncluso in Kindle Unlimited.\nL’inizio gratis, PDF o EPUB: https://libri.diasio.ch/oblio/\n\n#AltaTensione #LetteraturaNoir #ThrillerPsicologico #Satira #Ironia #BookstagramItalia #ConsigliDiLettura #ScrittoriItaliani #SvizzeraItaliana #Ticino",
-      "commento": "Troppo poco sollevata per uno spot sul sollievo. Dora ha visto di peggio, ma non molto."
+      "commento": "Troppo poco sollevata per uno spot sul sollievo. Dora ha visto di peggio, ma non molto.",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): grafica, copertura media 24"
     },
     {
       "id": "q76-acquaferma",
@@ -4292,7 +4470,10 @@
       "tipo": "storia",
       "quando": "2027-01-06T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q76-acquaferma.jpg"
+      "immagine": "social/img/story/q76-acquaferma.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "asmr4-vuoto-diffusore",
@@ -4335,7 +4516,10 @@
       "tipo": "storia",
       "quando": "2027-01-07T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q77-pilastri.jpg"
+      "immagine": "social/img/story/q77-pilastri.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "r21-oblio-gratis",
@@ -4364,7 +4548,10 @@
       "tipo": "storia",
       "quando": "2027-01-08T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q78-igiene.jpg"
+      "immagine": "social/img/story/q78-igiene.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "t05-newsletter",
@@ -4375,7 +4562,9 @@
       "quando": "2027-01-09T12:34",
       "segmento": "Testo · Newsletter",
       "didascalia": "Una mail quando esce la prossima storia: solo un avviso e qualche estratto, niente rumore. Ti iscrivi dal sito, dove trovi anche l’inizio gratuito di ogni romanzo: https://libri.diasio.ch/\n\nI quattro romanzi completi sono su Amazon Kindle:\nVuoto a rendere (satira): https://www.amazon.it/dp/B0HM4HFK34\nL’Aritmetica del Consenso (noir dinastico): https://www.amazon.it/dp/B0HM3Y19B6\nIl Bug della Trasparenza (noir sociale): https://www.amazon.it/dp/B0HLN2VSJP\nL’Economia dell’Oblio (thriller psicologico): https://www.amazon.it/dp/B0HLMKWJZ5\nTutti inclusi in Kindle Unlimited.\n\n#ThrillerPsicologico #LetteraturaNoir #ThrillerItaliano #NoirItaliano #BookstagramItalia #ConsigliDiLettura #EditoriaItaliana #Ticino #LeggereInSvizzera #ScrittoriSvizzeri",
-      "link": "https://libri.diasio.ch/"
+      "link": "https://libri.diasio.ch/",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): post di testo solo Facebook"
     },
     {
       "id": "q79-guasto",
@@ -4393,7 +4582,10 @@
       "tipo": "storia",
       "quando": "2027-01-09T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q79-guasto.jpg"
+      "immagine": "social/img/story/q79-guasto.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu21-qm-cade",
@@ -4412,7 +4604,10 @@
       "tipo": "storia",
       "quando": "2027-01-10T12:26",
       "segmento": "Storia · D.IAsio music (highlight Musica)",
-      "immagine": "social/img/story/mus21-qm-cade.jpg"
+      "immagine": "social/img/story/mus21-qm-cade.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "mu21t-qm-cade",
@@ -4448,7 +4643,10 @@
       "tipo": "storia",
       "quando": "2027-01-10T23:13",
       "segmento": "Storia · Citazioni D. Iasio",
-      "immagine": "social/img/story/q80-lembo.jpg"
+      "immagine": "social/img/story/q80-lembo.jpg",
+      "piattaforme": [
+        "instagram"
+      ]
     },
     {
       "id": "t04-oblio-listino",
@@ -4459,7 +4657,9 @@
       "quando": "2027-01-11T12:16",
       "segmento": "Testo · Satira",
       "didascalia": "Quanto vale un dolore? Un lutto pulito quattromila euro, una vergogna novecento, una cotta non ricambiata sessanta. È il listino di uno studio di estrazioni, in L’Economia dell’Oblio.\nL’inizio è gratis.\nOra su Amazon Kindle: https://www.amazon.it/dp/B0HLMKWJZ5\nIncluso in Kindle Unlimited.\n\n#ThrillerPsicologico #LibriThriller #LetteraturaNoir #CommediaNera #Ironia #LibriDaLeggere #ConsigliDiLettura #ScrittoriItaliani #SvizzeraItaliana #ScrittoriSvizzeri",
-      "link": "https://libri.diasio.ch/oblio/"
+      "link": "https://libri.diasio.ch/oblio/",
+      "sospeso": true,
+      "nota": "Sospeso il 06.12.2026 (piano social 2027): post di testo solo Facebook"
     },
     {
       "id": "r22-bug-rettifica",
