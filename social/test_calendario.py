@@ -26,6 +26,11 @@ def tiktok(p):
     return p.get("piattaforme") == ["tiktok"]
 
 
+def musica(p):
+    """Brano di D.IAsio (id mu*): dal 06.12.2026 i TikTok di libri e musica escono tutti su @d.diasio (canale "musica")."""
+    return p["id"].startswith("mu")
+
+
 def file_serve(p):
     """Vero se i file del post servono ancora: post non ancora uscito su tutte le sue piattaforme.
     I media dei post già usciti si tolgono dal repo dopo ogni serie (social/tools/pulisci_media.py, 27/10/2026)."""
@@ -147,7 +152,7 @@ class TikTok(unittest.TestCase):
     def test_ia_dichiarata_e_riga_kindle(self):
         for p in self.t:
             self.assertTrue(p.get("ia", True), f"{p['id']}: contenuto IA non dichiarato")
-            if p.get("tiktok_canale") == "musica":   # profilo personale @d.diasio: solo musica, niente pubblicità ai libri
+            if musica(p):   # brani: niente riga Kindle, dichiarazione IA di Davide (dal 06.12.2026 libri e musica sullo stesso @d.diasio)
                 self.assertNotIn("Amazon Kindle", p["didascalia"], f"{p['id']}: riga Kindle sul profilo musicale")
                 self.assertIn("ausilio di strumenti IA", p["didascalia"], f"{p['id']}: manca la dichiarazione IA di Davide")
                 continue
@@ -409,5 +414,5 @@ class Commenti(unittest.TestCase):
     def test_i_video_tiktok_dei_libri_hanno_il_commento(self):
         """Da qui in avanti ogni video del TikTok dei libri ha il suo commento da fissare."""
         for p in self.tutti:
-            if tiktok(p) and not p.get("tiktok_canale") and p["quando"] >= "2026-11-20" and not p.get("sospeso") and file_serve(p):
+            if tiktok(p) and not musica(p) and p["quando"] >= "2026-11-20" and not p.get("sospeso") and file_serve(p):
                 self.assertTrue(p.get("commento"), f"{p['id']}: manca il commento da fissare")
