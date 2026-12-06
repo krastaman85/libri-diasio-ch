@@ -2956,6 +2956,25 @@
         "ora_utc": "2026-12-06T19:38:44+00:00",
         "commento": "errore"
       }
+    },
+    "q45-preda": {
+      "instagram": {
+        "media_id": "17921103288537881",
+        "link": "https://www.instagram.com/reel/Dgn4xkDKoRL/",
+        "ora_utc": "2026-12-06T22:10:07+00:00"
+      },
+      "facebook": {
+        "post_id": "2365201934275337",
+        "link": "https://www.facebook.com/2365201934275337",
+        "ora_utc": "2026-12-06T22:10:12+00:00"
+      }
+    },
+    "q45s-preda": {
+      "instagram": {
+        "media_id": "18102482114450528",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4046454717538813795",
+        "ora_utc": "2026-12-06T22:10:22+00:00"
+      }
     }
   }
 }
