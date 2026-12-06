@@ -2942,6 +2942,20 @@
         "link": "https://www.facebook.com/1073254855775660",
         "ora_utc": "2026-12-05T22:10:27+00:00"
       }
+    },
+    "vn3-vuoto-puntualita": {
+      "instagram": {
+        "media_id": "18378199492301299",
+        "link": "https://www.instagram.com/reel/Dgnn4dPhtoe/",
+        "ora_utc": "2026-12-06T19:38:37+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1184050127354870",
+        "link": "https://www.facebook.com/1184050127354870",
+        "ora_utc": "2026-12-06T19:38:44+00:00",
+        "commento": "errore"
+      }
     }
   }
 }
