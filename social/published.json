@@ -2983,6 +2983,27 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-07T09:54:29+00:00"
       }
+    },
+    "mt5-certificato-grotto": {
+      "instagram": {
+        "media_id": "18129533383958044",
+        "link": "https://www.instagram.com/p/Dgp-9nroARm/",
+        "ora_utc": "2026-12-07T17:38:31+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122125889391500199",
+        "link": "https://www.facebook.com/1377129402146055_122125889391500199",
+        "ora_utc": "2026-12-07T17:38:37+00:00",
+        "commento": "errore"
+      }
+    },
+    "mts5-certificato-grotto": {
+      "instagram": {
+        "media_id": "17909879199354847",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4047042802865942894",
+        "ora_utc": "2026-12-07T17:38:48+00:00"
+      }
     }
   }
 }
