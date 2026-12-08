@@ -3052,6 +3052,25 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4047803509572348866",
         "ora_utc": "2026-12-08T18:50:13+00:00"
       }
+    },
+    "q47-noir": {
+      "instagram": {
+        "media_id": "17986501428132930",
+        "link": "https://www.instagram.com/reel/DgtCWpIhbBy/",
+        "ora_utc": "2026-12-08T22:10:13+00:00"
+      },
+      "facebook": {
+        "post_id": "2141960416462327",
+        "link": "https://www.facebook.com/2141960416462327",
+        "ora_utc": "2026-12-08T22:10:18+00:00"
+      }
+    },
+    "q47s-noir": {
+      "instagram": {
+        "media_id": "17958257250318820",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4047904324642258417",
+        "ora_utc": "2026-12-08T22:10:25+00:00"
+      }
     }
   }
 }
