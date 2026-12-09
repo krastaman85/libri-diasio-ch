@@ -1,6 +1,6 @@
 """Rubrica «Citazioni D. Iasio»: variabili dei Reel e voci del calendario.
 
-Legge social/citazioni/citazioni.json e, nell'ordine del file, assegna una sera a ogni frase dal giorno «inizio»:
+Legge social/citazioni/citazioni.json e, nell'ordine del file, assegna una sera a ogni frase dal giorno «inizio» (dal 15/12/2026 solo martedi, giovedi e sabato: campo «cadenza»):
 Reel alle 23:10 (Instagram e Facebook) e, nella stessa esecuzione, la Storia della stessa frase (campo "poi"
 del Reel); l'orario 23:13 della Storia serve solo da ripiego se il Reel non esce.
 
@@ -35,12 +35,27 @@ def carica():
     return json.loads(DATI.read_text(encoding="utf-8"))
 
 
+def sere(d):
+    """Sere della rubrica, una dopo l'altra dal giorno «inizio».
+    Dal giorno cadenza.dal (decisione dell'utente del 7/12/2026) solo nei giorni cadenza.giorni
+    (lunedi=0), saltando le date in cadenza.pause ([dal, al] inclusi), per esempio le settimane di lancio dei brani."""
+    g = date.fromisoformat(d["inizio"])
+    cad = d.get("cadenza")
+    while True:
+        ok = True
+        if cad and g >= date.fromisoformat(cad["dal"]):
+            s = g.isoformat()
+            ok = g.weekday() in cad["giorni"] and not any(a <= s <= b for a, b in cad.get("pause", []))
+        if ok:
+            yield g
+        g += timedelta(days=1)
+
+
 def voci(d):
     """(numero, id, data, citazione) nell'ordine del file."""
-    g0 = date.fromisoformat(d["inizio"])
-    for i, c in enumerate(d["citazioni"]):
+    for (i, c), g in zip(enumerate(d["citazioni"]), sere(d)):
         n = i + 1
-        yield n, f"q{n:02d}-{c['slug']}", g0 + timedelta(days=i), c
+        yield n, f"q{n:02d}-{c['slug']}", g, c
 
 
 def tag(n, c, fb):
@@ -59,10 +74,21 @@ def tag(n, c, fb):
     return res
 
 
-def didascalia(n, c, fb):
+APPUNTAMENTO = "Una frase ogni sera alle 23:10."
+
+
+def appuntamento(d, g):
+    """Riga d'appuntamento della didascalia: dal giorno cadenza.dal vale «appuntamento» di citazioni.json (7/12/2026)."""
+    cad = d.get("cadenza")
+    if cad and d.get("appuntamento") and g >= date.fromisoformat(cad["dal"]):
+        return d["appuntamento"]
+    return APPUNTAMENTO
+
+
+def didascalia(n, c, fb, app=APPUNTAMENTO):
     # Dal 31/10/2026 (scelta dell'autore) le frasi delle 23:10 sono pensieri a sé, non pubblicità ai libri:
     # niente titolo, link o riga Kindle; solo la frase, la firma e l'appuntamento.
-    righe = [f"«{c['testo']}»", "— D. Iasio", "", "Una frase ogni sera alle 23:10."]
+    righe = [f"«{c['testo']}»", "— D. Iasio", "", app]
     return "\n".join(righe) + "\n\n" + " ".join(tag(n, c, fb))
 
 
@@ -83,15 +109,17 @@ def calendario(d):
         sid = pid.replace("-", "s-", 1)
         reel = {"id": pid, "tipo": "reel", "quando": f"{g.isoformat()}T{d['ora_reel']}",
                 "segmento": "Reel · Citazioni D. Iasio", "video": f"social/video/{pid}.mp4", "miniatura_ms": 12500,
-                "didascalia": didascalia(n, c, False), "didascalia_fb": didascalia(n, c, True), "poi": sid}
+                "didascalia": didascalia(n, c, False, appuntamento(d, g)), "didascalia_fb": didascalia(n, c, True, appuntamento(d, g)), "poi": sid}
         storia = {"id": sid, "tipo": "storia", "quando": f"{g.isoformat()}T{d['ora_storia']}",
                   "segmento": "Storia · Citazioni D. Iasio", "immagine": f"social/img/story/{pid}.jpg"}
         nuove += [reel, storia]
     # la miniatura gia' fissata a mano (firma + 0,8 s) non va persa quando si rigenera
-    vecchie = {p["id"]: p["miniatura_ms"] for p in cal["post"] if "miniatura_ms" in p}
+    # come le piattaforme scelte a mano (Storie solo Instagram): una rigenerazione non deve cambiarle (7/12/2026)
+    vecchie = {p["id"]: p for p in cal["post"]}
     for p in nuove:
-        if p["id"] in vecchie:
-            p["miniatura_ms"] = vecchie[p["id"]]
+        for campo in ("miniatura_ms", "piattaforme"):
+            if campo in vecchie.get(p["id"], {}):
+                p[campo] = vecchie[p["id"]][campo]
     ids = {p["id"] for p in nuove}
     tenute = [p for p in cal["post"] if p["id"] not in ids or p["id"] in pub]
     gia = {p["id"] for p in tenute}

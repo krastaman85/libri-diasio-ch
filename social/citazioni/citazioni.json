@@ -1,8 +1,10 @@
 {
-  "nota": "Rubrica «Citazioni D. Iasio»: frasi originali dell'autore, firmate D. Iasio. Ogni sera alle 23:10 (Europe/Zurich) un Reel, alle 23:13 la stessa frase come Storia. Revisione e verifica di originalità del 12/10/2026: documento completo nel Drive dell'autore, cartella «Citazioni D. Iasio». Il campo «libro» decide il romanzo consigliato nella didascalia; «ironica» decide se si possono usare i tag di satira.",
+  "nota": "Rubrica «Citazioni D. Iasio»: frasi originali dell'autore, firmate D. Iasio. Alle 23:10 (ogni sera fino al 13/12/2026, poi martedì, giovedì e sabato; Europe/Zurich) un Reel, alle 23:13 la stessa frase come Storia. Revisione e verifica di originalità del 12/10/2026: documento completo nel Drive dell'autore, cartella «Citazioni D. Iasio». Il campo «libro» decide il romanzo consigliato nella didascalia; «ironica» decide se si possono usare i tag di satira.",
   "inizio": "2026-10-23",
   "ora_reel": "23:10",
   "ora_storia": "23:13",
+  "cadenza": {"dal": "2026-12-14", "giorni": [1, 3, 5], "pause": [["2027-01-28", "2027-01-28"], ["2027-02-15", "2027-02-27"]], "nota": "Decisione dell'utente del 7/12/2026: dal 15/12 la frase esce solo martedì, giovedì e sabato (lunedì=0); nessuna frase alla vigilia di «Spirale di vetro» (28/1) né nelle due settimane di «Venerdì Nero» (15-27/2)."},
+  "appuntamento": "Una frase alle 23:10, il martedì, il giovedì e il sabato.",
   "citazioni": [
     {"slug": "mutuo", "libro": "aritmetica", "ironica": true, "enfasi": "benissimo", "testo": "I serial killer di oggi non sgozzano nei vicoli. Ti approvano il mutuo a tasso variabile. E la notte dormono benissimo."},
     {"slug": "cena", "libro": "bug", "ironica": false, "enfasi": "cena", "testo": "La gente non vuole giustizia. Vuole un colpevole da linciare prima di cena, per non sentire il sapore della propria vita."},

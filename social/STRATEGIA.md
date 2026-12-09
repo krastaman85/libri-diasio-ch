@@ -150,4 +150,5 @@ Uscita prevista **venerdì 23 ottobre 2026**, romanzo intero (sei puntate in un 
 - 47 frasi dal 23/10 all'8/12/2026, in `citazioni/citazioni.json` (ordine = calendario, rotazione tra i quattro romanzi). Revisione, scarti e verifica di originalità nel Drive dell'autore, cartella «Citazioni D. Iasio».
 - Ogni didascalia: la frase, la firma, la riga della rubrica, il romanzo consigliato (campo `libro`) con riga Amazon Kindle e Kindle Unlimited; Instagram 5 tag, Facebook 10, dal vocabolario. Tag di satira solo sulle frasi marcate `ironica`; mai sulle frasi abbinate all'Oblio.
 - Generazione: `python3 social/tools/citazioni.py --vars --calendar`, poi `social/reels-src/render-citazioni.sh`.
+- Dal 15/12/2026 (decisione dell'utente del 7/12): solo martedì, giovedì e sabato; dettagli in `CLAUDE.md` e nel campo `cadenza` di `social/citazioni/citazioni.json`.
 - Da misurare dopo 2-3 settimane: copertura e salvataggi dei Reel delle 23:10 rispetto agli altri Reel.
