@@ -3085,6 +3085,25 @@
         "ora_utc": "2026-12-09T18:39:27+00:00",
         "commento": "errore"
       }
+    },
+    "q48-nord": {
+      "instagram": {
+        "media_id": "18094021988251731",
+        "link": "https://www.instagram.com/reel/DgvnJSjvlRp/",
+        "ora_utc": "2026-12-09T22:10:07+00:00"
+      },
+      "facebook": {
+        "post_id": "1849133763137750",
+        "link": "https://www.facebook.com/1849133763137750",
+        "ora_utc": "2026-12-09T22:10:12+00:00"
+      }
+    },
+    "q48s-nord": {
+      "instagram": {
+        "media_id": "18647692756036252",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4048629043767755105",
+        "ora_utc": "2026-12-09T22:10:19+00:00"
+      }
     }
   }
 }
