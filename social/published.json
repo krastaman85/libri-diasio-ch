@@ -3112,6 +3112,27 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-10T08:21:59+00:00"
       }
+    },
+    "mt6-accettazione-nebbia": {
+      "instagram": {
+        "media_id": "17886706644627469",
+        "link": "https://www.instagram.com/p/DgxEw2Km2Ly/",
+        "ora_utc": "2026-12-10T11:43:49+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122126470425500199",
+        "link": "https://www.facebook.com/1377129402146055_122126470425500199",
+        "ora_utc": "2026-12-10T11:43:56+00:00",
+        "commento": "errore"
+      }
+    },
+    "mts6-accettazione-nebbia": {
+      "instagram": {
+        "media_id": "18087943994385467",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4049038617142357754",
+        "ora_utc": "2026-12-10T11:44:07+00:00"
+      }
     }
   }
 }
