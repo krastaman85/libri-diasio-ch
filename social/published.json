@@ -3133,6 +3133,25 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4049038617142357754",
         "ora_utc": "2026-12-10T11:44:07+00:00"
       }
+    },
+    "q49-rovine": {
+      "instagram": {
+        "media_id": "18039575000887940",
+        "link": "https://www.instagram.com/reel/DgyL6koKzej/",
+        "ora_utc": "2026-12-10T22:10:11+00:00"
+      },
+      "facebook": {
+        "post_id": "1705994137587745",
+        "link": "https://www.facebook.com/1705994137587745",
+        "ora_utc": "2026-12-10T22:10:16+00:00"
+      }
+    },
+    "q49s-rovine": {
+      "instagram": {
+        "media_id": "18652202857029185",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4049353851023881129",
+        "ora_utc": "2026-12-10T22:10:28+00:00"
+      }
     }
   }
 }
