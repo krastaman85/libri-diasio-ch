@@ -3104,6 +3104,14 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4048629043767755105",
         "ora_utc": "2026-12-09T22:10:19+00:00"
       }
+    },
+    "tsu06-sala-ulivo-rotterdam": {
+      "tiktok": {
+        "buffer_post_id": "6b1a6129f8bdb4a1b1c1fa79",
+        "dueAt": "2026-12-11T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-10T08:21:59+00:00"
+      }
     }
   }
 }
