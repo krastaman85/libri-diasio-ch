@@ -1,0 +1,16 @@
+name: Verifica Audio API (sola lettura)
+on:
+  push:
+    branches: [verifica-audio-api]
+permissions:
+  contents: read
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 social/tools/verifica_audio_api.py
+        env:
+          IG_FB_TOKEN: ${{ secrets.IG_FB_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
