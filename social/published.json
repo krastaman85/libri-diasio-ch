@@ -3166,6 +3166,27 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-11T11:03:28+00:00"
       }
+    },
+    "pb6-bug-puntata-6": {
+      "instagram": {
+        "media_id": "18582301795074014",
+        "link": "https://www.instagram.com/p/Dg0RqN1FsAQ/",
+        "ora_utc": "2026-12-11T17:34:18+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122126800935500199",
+        "link": "https://www.facebook.com/1377129402146055_122126800935500199",
+        "ora_utc": "2026-12-11T17:34:32+00:00",
+        "commento": "errore"
+      }
+    },
+    "pbs6-bug-puntata-6": {
+      "instagram": {
+        "media_id": "17935897836164916",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4049939847091474293",
+        "ora_utc": "2026-12-11T17:34:41+00:00"
+      }
     }
   }
 }
