@@ -1,0 +1,45 @@
+name: Capsule Dark-Social, ciclo 48 ore
+
+# Ogni mattina legge gli Insights delle capsule uscite da almeno 48 ore (copertura, invii, visione, salto)
+# e aggiorna social/capsule/esiti.json e social/capsule/ESITI.md con la decisione: scarta, rifai aggancio,
+# ottimizza aggancio, serializza. Non pubblica nulla. Stesso token e stesso permesso di social-misure.
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-publish   # stessa coda della pubblicazione: mai due scritture insieme su main
+  cancel-in-progress: false
+
+jobs:
+  ciclo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Leggi le capsule
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          if ! grep -q '"cap[0-9][0-9]-' social/published.json && ! grep -q '"link": "https' social/capsule/capsule.json; then
+            echo "Nessuna capsula ancora uscita."
+            exit 0
+          fi
+          python3 social/capsule/ciclo.py
+      - name: Salva gli esiti
+        run: |
+          if [ -n "$(git status --porcelain social/capsule)" ]; then
+            git config user.name "social-bot"
+            git config user.email "social-bot@users.noreply.github.com"
+            git add social/capsule/esiti.json social/capsule/ESITI.md
+            git commit -m "social: esiti delle capsule"
+            git pull --rebase -q
+            git push
+          fi

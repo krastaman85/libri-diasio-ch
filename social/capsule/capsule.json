@@ -1,0 +1,228 @@
+{
+  "_nota": "Banca delle Capsule Dark-Social (dal 11/12/2026). Una capsula = un Reel di 15 s che chi guarda manda in DM a una persona precisa. La frase di chiusura ('sigillo') è sempre testuale dalla Puntata 1 (download/*.epub): lo controlla test_capsule.py. Il titolo del libro va solo in didascalia.",
+  "libro": "vuoto",
+  "capsule": [
+    {
+      "id": "cap07",
+      "slug": "regalo",
+      "lotto": 1,
+      "matrice": "proposta",
+      "destinatario": "chi deve farti un regalo di Natale",
+      "aggancio": "Se ti hanno mandato questo, il regalo di Natale è deciso.",
+      "atto": [
+        "Un romanzo satirico ticinese.",
+        "Si legge in una sera. Fa ridere. Poi no."
+      ],
+      "sigillo": "Il morto arrivò alle 10:40, con venti minuti d'anticipo.",
+      "sfondo": {
+        "video": "social/video/vn3-vuoto-puntualita.mp4",
+        "da": 0.8
+      },
+      "didascalia": "Vuoto a rendere, di D. Iasio. È la prima riga.",
+      "stato": "pronta",
+      "quando": "2026-12-13T20:23",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Paper Grand Hotel"
+    },
+    {
+      "id": "cap01",
+      "slug": "rotterdam",
+      "lotto": 1,
+      "matrice": "sollecito",
+      "destinatario": "il parente che a Natale «si collega in videochiamata»",
+      "aggancio": "Manda questo a chi a Natale «si collega in videochiamata».",
+      "atto": [
+        "Quest'anno la nonna ha chiesto una cosa sola.",
+        "Presenza. Di persona. Non in streaming."
+      ],
+      "sigillo": "Spettatori connessi: 1. Località: Rotterdam.",
+      "sfondo": {
+        "video": "social/video/vn1-vuoto-wifi.mp4",
+        "da": 0.6
+      },
+      "didascalia": "Invia senza aggiungere una parola.",
+      "stato": "pronta",
+      "quando": "2026-12-16T19:44",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Distant Glow of Morning Rooms"
+    },
+    {
+      "id": "cap09",
+      "slug": "pranzo",
+      "lotto": 1,
+      "matrice": "decisione",
+      "destinatario": "il gruppo di famiglia che non decide chi organizza il pranzo di Natale",
+      "aggancio": "Chi riceve questo video organizza il pranzo di Natale.",
+      "atto": [
+        "Chi lo manda porta il vino.",
+        "Poi, all'uscita, ci si stringe la mano. In fila."
+      ],
+      "sigillo": "È l'unico rito che nessun consulente ha mai saputo migliorare.",
+      "sfondo": {
+        "video": "social/video/asmr1-vuoto-fazzoletto.mp4",
+        "da": 0.6
+      },
+      "didascalia": "Regola valida in tutto il Cantone.",
+      "stato": "pronta",
+      "quando": "2026-12-17T19:26",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Between Quiet Walls"
+    },
+    {
+      "id": "cap04",
+      "slug": "engagement",
+      "lotto": 1,
+      "matrice": "specchio",
+      "destinatario": "chi lavora nel marketing o gestisce i social",
+      "aggancio": "Manda questo a chi lavora nel marketing.",
+      "atto": [
+        "Funerale. Foto del defunto, musica in tono maggiore.",
+        "Nell'ultima foto sorride a un cane."
+      ],
+      "sigillo": "Il cane non era suo. Lo aveva scelto l'algoritmo: i cani fanno engagement.",
+      "sfondo": {
+        "immagine": "social/img/scene/Vuoto_cane-monitor_9x16.jpg"
+      },
+      "didascalia": "Sai già a chi mandarlo.",
+      "stato": "pronta",
+      "y_aggancio": 1010,
+      "quando": "2026-12-19T17:18",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Distant Room Glow"
+    },
+    {
+      "id": "cap08",
+      "slug": "calzini",
+      "lotto": 2,
+      "matrice": "proposta",
+      "destinatario": "chi ogni anno ti regala calzini",
+      "aggancio": "Manda questo a chi ogni Natale ti regala calzini.",
+      "atto": [
+        "Quest'anno proviamo un'altra cosa.",
+        "Prima riga del libro:"
+      ],
+      "sigillo": "Per un defunto è il massimo della puntualità.",
+      "sfondo": {
+        "immagine": "social/img/scene/Vuoto_wifi_9x16.jpg"
+      },
+      "didascalia": "Vuoto a rendere, di D. Iasio. Senza calzini.",
+      "stato": "pronta",
+      "quando": "2026-12-20T20:11",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Paper Grand Hotel"
+    },
+    {
+      "id": "cap05",
+      "slug": "cose-semplici",
+      "lotto": 2,
+      "matrice": "specchio",
+      "destinatario": "chi lavora nelle risorse umane o scrive auguri aziendali",
+      "aggancio": "Manda questo a chi scrive gli auguri di Natale aziendali.",
+      "atto": [
+        "Campo «hobby»: vuoto.",
+        "Il sistema compila da solo."
+      ],
+      "sigillo": "«Aldo amava le cose semplici»",
+      "sfondo": {
+        "video": "social/video/asmr4-vuoto-diffusore.mp4",
+        "da": 0.6
+      },
+      "didascalia": "Valore predefinito: non offende nessuno.",
+      "stato": "pronta",
+      "quando": "2026-12-21T12:24",
+      "trial": "SS_PERFORMANCE",
+      "pubblicazione": "manuale",
+      "link": "",
+      "brano_previsto": "audio di tendenza scelto da Davide nell'app (prova A/B)"
+    },
+    {
+      "id": "cap06",
+      "slug": "sembra",
+      "lotto": 1,
+      "matrice": "dibattito",
+      "destinatario": "chi sostiene che conta solo come appare",
+      "aggancio": "Per chi dice «l'importante è come appare».",
+      "atto": [
+        "Quaranta sedie. Nove persone.",
+        "Sei erano pagate per esserci."
+      ],
+      "sigillo": "Sembra. Il prodotto era quello. Non il funerale: il sembra.",
+      "sfondo": {
+        "video": "social/video/vn3-vuoto-puntualita.mp4",
+        "da": 0.6
+      },
+      "didascalia": "Avevi ragione tu. Purtroppo.",
+      "stato": "pronta",
+      "quando": "2026-12-22T19:33",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Between Quiet Walls"
+    },
+    {
+      "id": "cap02",
+      "slug": "affitto",
+      "lotto": 2,
+      "matrice": "sollecito",
+      "destinatario": "chi chiama i genitori solo quando serve qualcosa",
+      "aggancio": "Manda questo a chi non chiama casa da settembre.",
+      "atto": [
+        "Non è un rimprovero.",
+        "È solo un promemoria con le date."
+      ],
+      "sigillo": "Ventisei anni di contratto senza un ritardo. Il signor Soldati era sempre in regola.",
+      "sfondo": {
+        "video": "social/video/asmr7-vuoto-porta.mp4",
+        "da": 0.3
+      },
+      "didascalia": "Una telefonata costa meno di un regalo.",
+      "stato": "pronta",
+      "quando": "2026-12-24T19:18",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "First Light Through Quiet Walls"
+    },
+    {
+      "id": "cap10",
+      "slug": "parole-giuste",
+      "lotto": 2,
+      "matrice": "specchio",
+      "destinatario": "la collega che a fine turno fa la storia su Instagram",
+      "aggancio": "Manda questo a chi ha la frase giusta per ogni riunione.",
+      "atto": [
+        "Tre riunioni al giorno.",
+        "Voce calibrata. Mai una parola fuori posto."
+      ],
+      "sigillo": "Sapeva abbassare di mezzo tono sulle parole giuste, e le parole giuste le aveva in un file.",
+      "sfondo": {
+        "immagine": "social/img/scene/Mod_A_scrivania-ufficio_9x16.jpg"
+      },
+      "didascalia": "Tutti ne conosciamo una.",
+      "stato": "pronta",
+      "quando": "2026-12-27T20:14",
+      "trial": "SS_PERFORMANCE",
+      "pubblicazione": "manuale",
+      "link": "",
+      "brano_previsto": "audio di tendenza scelto da Davide nell'app (prova A/B)"
+    },
+    {
+      "id": "cap03",
+      "slug": "procedura",
+      "lotto": 2,
+      "matrice": "specchio",
+      "destinatario": "il collega che risponde «come da procedura»",
+      "aggancio": "Manda questo al collega che risponde «come da procedura».",
+      "atto": [
+        "Il problema era segnalato da tre settimane.",
+        "Lui, intanto, ha fatto tutto giusto."
+      ],
+      "sigillo": "Non mi ringrazi, ho seguito la procedura.",
+      "sfondo": {
+        "video": "social/video/asmr5-vuoto-timbro.mp4",
+        "da": 0.6
+      },
+      "didascalia": "Ognuno ha il suo Orelli in ufficio.",
+      "stato": "pronta",
+      "quando": "2026-12-29T19:29",
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Evening Room Haze"
+    }
+  ]
+}
