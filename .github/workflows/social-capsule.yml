@@ -28,7 +28,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
-          if ! grep -q '"cap[0-9][0-9]-' social/published.json; then
+          if ! grep -q '"cap[0-9][0-9]-' social/published.json && ! grep -q '"link": "https' social/capsule/capsule.json; then
             echo "Nessuna capsula ancora uscita."
             exit 0
           fi

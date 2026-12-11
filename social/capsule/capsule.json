@@ -21,7 +21,8 @@
       "didascalia": "Vuoto a rendere, di D. Iasio. È la prima riga.",
       "stato": "pronta",
       "quando": "2026-12-13T20:23",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Paper Grand Hotel"
     },
     {
       "id": "cap01",
@@ -42,7 +43,8 @@
       "didascalia": "Invia senza aggiungere una parola.",
       "stato": "pronta",
       "quando": "2026-12-16T19:44",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Distant Glow of Morning Rooms"
     },
     {
       "id": "cap09",
@@ -63,7 +65,8 @@
       "didascalia": "Regola valida in tutto il Cantone.",
       "stato": "pronta",
       "quando": "2026-12-17T19:26",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Between Quiet Walls"
     },
     {
       "id": "cap04",
@@ -84,7 +87,8 @@
       "stato": "pronta",
       "y_aggancio": 1010,
       "quando": "2026-12-19T17:18",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Distant Room Glow"
     },
     {
       "id": "cap08",
@@ -104,7 +108,8 @@
       "didascalia": "Vuoto a rendere, di D. Iasio. Senza calzini.",
       "stato": "pronta",
       "quando": "2026-12-20T20:11",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Paper Grand Hotel"
     },
     {
       "id": "cap05",
@@ -125,7 +130,10 @@
       "didascalia": "Valore predefinito: non offende nessuno.",
       "stato": "pronta",
       "quando": "2026-12-21T12:24",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "pubblicazione": "manuale",
+      "link": "",
+      "brano_previsto": "audio di tendenza scelto da Davide nell'app (prova A/B)"
     },
     {
       "id": "cap06",
@@ -146,7 +154,8 @@
       "didascalia": "Avevi ragione tu. Purtroppo.",
       "stato": "pronta",
       "quando": "2026-12-22T19:33",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Between Quiet Walls"
     },
     {
       "id": "cap02",
@@ -167,7 +176,8 @@
       "didascalia": "Una telefonata costa meno di un regalo.",
       "stato": "pronta",
       "quando": "2026-12-24T19:18",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "First Light Through Quiet Walls"
     },
     {
       "id": "cap10",
@@ -187,7 +197,10 @@
       "didascalia": "Tutti ne conosciamo una.",
       "stato": "pronta",
       "quando": "2026-12-27T20:14",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "pubblicazione": "manuale",
+      "link": "",
+      "brano_previsto": "audio di tendenza scelto da Davide nell'app (prova A/B)"
     },
     {
       "id": "cap03",
@@ -208,7 +221,8 @@
       "didascalia": "Ognuno ha il suo Orelli in ufficio.",
       "stato": "pronta",
       "quando": "2026-12-29T19:29",
-      "trial": "SS_PERFORMANCE"
+      "trial": "SS_PERFORMANCE",
+      "brano_previsto": "Evening Room Haze"
     }
   ]
 }

@@ -49,6 +49,8 @@ class Banca(unittest.TestCase):
             self.assertEqual(len(c["atto"]), 2, c["id"])
             video = " ".join([c["aggancio"], *c["atto"]]).lower()
             self.assertNotRegex(video, r"amazon|kindle|link in bio|seguimi|segui |vuoto a rendere|d\. iasio", f"{c['id']}: niente titolo o CTA dentro il video")
+            if c.get("audio"):
+                self.assertTrue((DIR / "capsule" / "audio" / c["audio"]["file"]).exists(), f"{c['id']}: manca il pezzo audio")
             s = c["sfondo"]
             self.assertTrue((DIR.parent / (s.get("video") or s.get("immagine"))).exists(), f"{c['id']}: manca lo sfondo")
 
@@ -59,6 +61,9 @@ class Calendario(unittest.TestCase):
         pub = json.loads((DIR / "published.json").read_text(encoding="utf-8"))["pubblicati"]
         for c in BANCA["capsule"]:
             pid = f"{c['id']}-{c['slug']}"
+            if c.get("pubblicazione") == "manuale":
+                self.assertNotIn(pid, cal, f"{pid}: la pubblica Davide a mano, non deve stare nel calendario automatico")
+                continue
             if not c.get("quando") or pid in pub:
                 continue
             p = cal.get(pid)

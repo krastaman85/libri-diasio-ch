@@ -12,7 +12,13 @@ Decisioni di Davide (11/12/2026): si parte con «Vuoto a rendere» e l'aggancio 
 | 3-11,5 s | **Atto delegato**: due righe che compaiono una alla volta | fa la cosa al posto di chi invia (ricorda, chiude la discussione, propone, decide, ritrae) |
 | 11,5-15 s | **Sigillo**: frase testuale della Puntata 1, in corsivo, su fondo più scuro | è la «firma invisibile»: niente logo, titolo, CTA o «seguimi» nel video |
 
-Titolo del libro e riga Kindle solo in didascalia. Sfondo: un fotogramma dei video di Vuoto già fatti (tagliato in alto per togliere l'etichetta) o una scena Firefly, con avvicinamento lento. Audio: traccia muta (il video si capisce da muto); un sottofondo si può aggiungere dall'app al momento della pubblicazione manuale, l'API non lo permette.
+Titolo del libro e riga Kindle solo in didascalia. Sfondo: un fotogramma dei video di Vuoto già fatti (tagliato in alto per togliere l'etichetta) o una scena Firefly, con avvicinamento lento.
+
+## Audio (verificato l'11/12/2026)
+
+- **API Instagram:** pubblica il video con l'audio che contiene; l'unico parametro audio dei Reel è `audio_name` (nome dell'audio originale, una volta sola). Nessun brano della libreria Instagram, quindi niente audio di tendenza in automatico.
+- **Automatico:** brani MusicAI con licenza (PDF in Drive, «Audio - Libri»). Campo `"audio": {"file": "...", "da": secondi}`: `capsula.py` prende 15 s da quel punto, entrata 0,4 s, uscita 2 s, -14 LUFS, picco sotto -1 dBTP. In `social/capsule/audio/` vanno **solo i pezzi brevi**, mai i brani interi (il repo è pubblico). Ogni capsula esce con `audio_nome` = «D. Iasio · Vuoto a rendere». Abbinamenti previsti in `brano_previsto` (da confermare all'ascolto). Senza `audio` la traccia è muta.
+- **Prova A/B:** le capsule con `"pubblicazione": "manuale"` (cap05, cap10) non entrano nel calendario: Davide le pubblica dall'app come Trial Reel con un audio di tendenza e incolla il permalink in `link`. `ciclo.py` le ritrova tra gli ultimi contenuti e le mette in `ESITI.md` con la colonna «Audio», accanto alle capsule automatiche della stessa matrice (cap04, cap03).
 
 ## Le 5 matrici (`matrice` nella banca)
 

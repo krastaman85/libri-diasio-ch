@@ -77,9 +77,30 @@ def banca():
     return {f"{c['id']}-{c['slug']}": c for c in b["capsule"]}
 
 
+def manuali(token):
+    """Prova A/B: capsule pubblicate a mano dall'app (con un audio di tendenza). In capsule.json hanno
+    "pubblicazione": "manuale" e "link": permalink del Reel; qui si ritrovano media_id e ora tra gli ultimi contenuti."""
+    import publish
+    voci = {c["link"].rstrip("/"): f"{c['id']}-{c['slug']}" for c in banca().values()
+            if c.get("pubblicazione") == "manuale" and c.get("link")}
+    if not voci:
+        return {}
+    me = publish.call(publish.IG_API, "GET", "me", token, {"fields": "user_id"})
+    uid = me.get("user_id") or me.get("id")
+    r = publish.call(publish.IG_API, "GET", f"{uid}/media", token, {"fields": "id,permalink,timestamp", "limit": "100"})
+    out = {}
+    for m in r.get("data", []):
+        pid = voci.get((m.get("permalink") or "").rstrip("/"))
+        if pid:
+            ts = m["timestamp"].replace("+0000", "+00:00")
+            out[pid] = {"instagram": {"media_id": m["id"], "link": m["permalink"], "ora_utc": ts}, "manuale": True}
+    return out
+
+
 def aggiorna(token, ora=None):
     ora = ora or datetime.now(timezone.utc)
     pub = json.loads((SOCIAL / "published.json").read_text(encoding="utf-8"))["pubblicati"]
+    pub = {**pub, **manuali(token)}
     esiti = json.loads(ESITI_JSON.read_text(encoding="utf-8")) if ESITI_JSON.exists() else {}
     for pid, stato in pub.items():
         ig = stato.get("instagram") or {}
@@ -92,7 +113,7 @@ def aggiorna(token, ora=None):
         eta = ora - uscita
         m = leggi(ig["media_id"], token) if eta >= ATTESA else {}
         rapporto, decisione = verdetto(m.get("reach", 0), m.get("shares", 0), eta)
-        esiti[pid] = {"uscito": ig["ora_utc"], "letto": ora.isoformat(timespec="seconds"), "link": ig.get("link", ""),
+        esiti[pid] = {"uscito": ig["ora_utc"], "audio": "tendenza (a mano)" if stato.get("manuale") else "MusicAI con licenza", "letto": ora.isoformat(timespec="seconds"), "link": ig.get("link", ""),
                       **m, "invii_su_copertura": None if rapporto is None else round(rapporto, 2), "decisione": decisione,
                       "chiuso": decisione not in ("in attesa", "in osservazione")}
     ESITI_JSON.write_text(json.dumps(esiti, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -105,14 +126,14 @@ def scrivi_md(esiti):
              f"Aggiornato: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. File scritto da `social/capsule/ciclo.py`: non modificarlo a mano.", "",
              "Rapporto = invii in privato / account raggiunti × 100. Soglie: sotto 0,5% scarta · 0,5-1% rifai l'aggancio · 1-2% ottimizza · sopra 2% serializza. "
              f"Sotto {COPERTURA_MIN} account raggiunti il rapporto non è affidabile e la capsula resta in osservazione fino a 7 giorni.", "",
-             "| Capsula | Matrice | Uscita | Copertura | Invii | Rapporto | Visione media | Salto | Decisione |",
-             "|---|---|---|---|---|---|---|---|---|"]
+             "| Capsula | Matrice | Audio | Uscita | Copertura | Invii | Rapporto | Visione media | Salto | Decisione |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
     for pid, e in sorted(esiti.items(), key=lambda kv: kv[1]["uscito"]):
         c = b.get(pid, {})
         rap = "–" if e.get("invii_su_copertura") is None else f"{e['invii_su_copertura']:.2f}%".replace(".", ",")
         vis = f"{e['ig_reels_avg_watch_time'] / 1000:.1f} s" if e.get("ig_reels_avg_watch_time") else "–"
         salto = f"{e['reels_skip_rate']}%" if e.get("reels_skip_rate") is not None else "–"
-        righe.append(f"| [{pid}]({e.get('link', '')}) | {c.get('matrice', '')} | {e['uscito'][:10]} | {e.get('reach', '–')} | {e.get('shares', '–')} | {rap} | {vis} | {salto} | **{e['decisione']}** |")
+        righe.append(f"| [{pid}]({e.get('link', '')}) | {c.get('matrice', '')} | {e.get('audio', '')} | {e['uscito'][:10]} | {e.get('reach', '–')} | {e.get('shares', '–')} | {rap} | {vis} | {salto} | **{e['decisione']}** |")
     righe += ["", "## Cosa fare", ""]
     for nome, testo in AZIONE.items():
         ids = [p for p, e in esiti.items() if e["decisione"] == nome]

@@ -133,15 +133,27 @@ class Strati:
         img.alpha_composite(strato)
 
 
+def audio_in(c):
+    """Ingresso audio e filtro: il pezzo da 15 s del brano con licenza indicato in "audio" (file in social/capsule/audio/,
+    solo pezzi brevi: il repo è pubblico), entrata 0,4 s, uscita 2 s, -14 LUFS e picco sotto -1 dBTP.
+    Senza "audio" la traccia è muta (le capsule si capiscono senza suono)."""
+    a = c.get("audio")
+    if not a:
+        return ["-f", "lavfi", "-t", str(DUR), "-i", "anullsrc=r=48000:cl=stereo"]
+    filtro = (f"[1:a]atrim=start={a.get('da', 0)}:duration={DUR},asetpts=PTS-STARTPTS,"
+              f"afade=t=in:d=0.4,afade=t=out:st={DUR - 2}:d=2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+    return ["-i", str(QUI / "audio" / a["file"]), "-filter_complex", filtro, "-map", "0:v", "-map", "[a]"]
+
+
 def rendi(c, uscita=None):
     uscita = Path(uscita or USCITA / f"{nome(c)}.mp4")
     st = Strati(c)
     with tempfile.TemporaryDirectory() as tmp:
         base = sfondo(c, tmp)
         cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-               "-f", "lavfi", "-t", str(DUR), "-i", "anullsrc=r=48000:cl=stereo",
+               *audio_in(c),
                "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
-               "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(uscita)]
+               "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", str(DUR), "-movflags", "+faststart", str(uscita)]
         p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for i in range(int(DUR * FPS)):
             t = i / FPS
@@ -195,6 +207,7 @@ def scegli(args):
 
 
 # ---------- calendario ----------
+AUDIO_NOME = "D. Iasio · Vuoto a rendere"     # nome dell'audio originale su Instagram (audio_name dell'API, si può dare una volta sola)
 KINDLE_IG = "«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio."
 TAG_IG = "#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri"
 
@@ -213,14 +226,17 @@ def calendario():
     per_id = {p["id"]: p for p in cal["post"]}
     n = 0
     for c in banca()["capsule"]:
-        if not c.get("quando"):
-            continue
         pid = nome(c)
+        if c.get("pubblicazione") == "manuale" and pid in per_id and pid not in pub:   # prova A/B: la pubblica Davide dall'app con un audio di tendenza
+            cal["post"].remove(per_id.pop(pid))
+        if not c.get("quando") or c.get("pubblicazione") == "manuale":
+            continue
         if pid in pub:
             continue
         voce = {"id": pid, "tipo": "reel", "quando": c["quando"], "segmento": "capsula",
                 "video": f"social/video/{pid}.mp4", "piattaforme": ["instagram"],
                 "trial": c.get("trial", "SS_PERFORMANCE"), "miniatura_ms": 0,
+                "audio_nome": AUDIO_NOME,
                 "didascalia": didascalia(c)}
         if c.get("stato") != "approvata":
             voce["sospeso"] = True          # esce solo dopo il sì di Davide (stato "approvata" nella banca)
