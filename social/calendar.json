@@ -4971,6 +4971,156 @@
       "piattaforme": [
         "instagram"
       ]
+    },
+    {
+      "id": "cap07-regalo",
+      "tipo": "reel",
+      "quando": "2026-12-13T20:23",
+      "segmento": "capsula",
+      "video": "social/video/cap07-regalo.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Vuoto a rendere, di D. Iasio. È la prima riga.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap01-rotterdam",
+      "tipo": "reel",
+      "quando": "2026-12-16T19:44",
+      "segmento": "capsula",
+      "video": "social/video/cap01-rotterdam.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Invia senza aggiungere una parola.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap09-pranzo",
+      "tipo": "reel",
+      "quando": "2026-12-17T19:26",
+      "segmento": "capsula",
+      "video": "social/video/cap09-pranzo.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Regola valida in tutto il Cantone.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap04-engagement",
+      "tipo": "reel",
+      "quando": "2026-12-19T17:18",
+      "segmento": "capsula",
+      "video": "social/video/cap04-engagement.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Sai già a chi mandarlo.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap08-calzini",
+      "tipo": "reel",
+      "quando": "2026-12-20T20:11",
+      "segmento": "capsula",
+      "video": "social/video/cap08-calzini.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Vuoto a rendere, di D. Iasio. Senza calzini.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap05-cose-semplici",
+      "tipo": "reel",
+      "quando": "2026-12-21T12:24",
+      "segmento": "capsula",
+      "video": "social/video/cap05-cose-semplici.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Valore predefinito: non offende nessuno.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap06-sembra",
+      "tipo": "reel",
+      "quando": "2026-12-22T19:33",
+      "segmento": "capsula",
+      "video": "social/video/cap06-sembra.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Avevi ragione tu. Purtroppo.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap02-affitto",
+      "tipo": "reel",
+      "quando": "2026-12-24T19:18",
+      "segmento": "capsula",
+      "video": "social/video/cap02-affitto.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Una telefonata costa meno di un regalo.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap10-parole-giuste",
+      "tipo": "reel",
+      "quando": "2026-12-27T20:14",
+      "segmento": "capsula",
+      "video": "social/video/cap10-parole-giuste.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Tutti ne conosciamo una.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
+    },
+    {
+      "id": "cap03-procedura",
+      "tipo": "reel",
+      "quando": "2026-12-29T19:29",
+      "segmento": "capsula",
+      "video": "social/video/cap03-procedura.mp4",
+      "piattaforme": [
+        "instagram"
+      ],
+      "trial": "SS_PERFORMANCE",
+      "miniatura_ms": 0,
+      "didascalia": "Ognuno ha il suo Orelli in ufficio.\n\n«Vuoto a rendere» di D. Iasio: su Amazon Kindle e in Kindle Unlimited, link in bio.\nVideo creato con l'IA.\n\n#RomanzoSatirico #Satira #Ticino #BookstagramItalia #ScrittoriSvizzeri",
+      "sospeso": true,
+      "nota": "capsula da approvare: in social/capsule/capsule.json mettere stato approvata e rilanciare calendario"
     }
   ]
 }

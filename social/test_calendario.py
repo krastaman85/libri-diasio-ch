@@ -338,7 +338,8 @@ class CaricoEUnicita(unittest.TestCase):
         giorni = {}
         for p in self.attivi:
             d = datetime.fromisoformat(p["quando"])
-            if d < self.DA or rubrica(p["id"]) or tiktok(p) or p["id"] in self.abbinati or p.get("tipo") == "storia":
+            # i Trial Reel (Capsule Dark-Social, 11/12/2026) li vede solo chi non segue: non pesano sul feed dei follower
+            if d < self.DA or rubrica(p["id"]) or tiktok(p) or p["id"] in self.abbinati or p.get("tipo") == "storia" or p.get("trial"):
                 continue
             giorni.setdefault(d.date(), []).append(p["id"])
         troppi = {str(g): v for g, v in giorni.items() if len(v) > 1}
