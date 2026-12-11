@@ -41,11 +41,17 @@ if IGT:
     print("4. Tipo di account Instagram (token attuale):", t.get("username"), t.get("account_type"), t.get("errore", ""))
 if not ig:
     sys.exit("Nessun account Instagram collegato alla Pagina: l'Audio API non si puo' usare.")
-for tipo, ricerca in (("music", None), ("original_sound", None), ("music", "noir"), ("music", "piano")):
-    q = {"audio_type": tipo, "user_id": ig}
-    if ricerca:
-        q["search_query"] = ricerca
-    r = get(FB, "ig_audio", T, **q)
-    print(f"5. Audio API {tipo}" + (f" «{ricerca}»" if ricerca else " (tendenza predefinita)") + ":", "ERRORE " + r["errore"].get("message", "") if r.get("errore") else f"{len(r.get('data', []))} risultati")
-    for a in r.get("data", [])[:8]:
-        print("   -", a.get("title"), "|", a.get("display_artist") or a.get("ig_username") or "", "|", round((a.get("duration_in_ms") or 0) / 1000), "s | ads", a.get("is_ads_eligible"))
+for ver in ("v26.0", "v22.0"):
+  FB = f"https://graph.facebook.com/{ver}"
+  print("   versione", ver)
+  for tipo, ricerca in (("music", None), ("original_sound", None), ("music", "noir")):
+      q = {"audio_type": tipo, "user_id": ig}
+      if ricerca:
+          q["search_query"] = ricerca
+      r = get(FB, "ig_audio", T, **q)
+      print(f"5. Audio API {tipo}" + (f" «{ricerca}»" if ricerca else " (tendenza predefinita)") + ":", "ERRORE " + r["errore"].get("message", "") if r.get("errore") else f"{len(r.get('data', []))} risultati")
+      if not r.get("data"):
+          grezzo = json.dumps(r, ensure_ascii=False)
+          print("   risposta grezza:", grezzo[:700])
+      for a in r.get("data", [])[:8]:
+          print("   -", a.get("title"), "|", a.get("display_artist") or a.get("ig_username") or "", "|", round((a.get("duration_in_ms") or 0) / 1000), "s | ads", a.get("is_ads_eligible"))
