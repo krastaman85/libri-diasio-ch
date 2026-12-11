@@ -3152,6 +3152,20 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4049353851023881129",
         "ora_utc": "2026-12-10T22:10:28+00:00"
       }
+    },
+    "mu17t-qm-prologo": {
+      "tiktok": {
+        "buffer_post_id": "6b1bd88294a7ff696d71b564",
+        "dueAt": "2026-12-12T19:31:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-11T11:03:28+00:00"
+      },
+      "youtube": {
+        "buffer_post_id": "6b1bd882baead1aa1bfe2517",
+        "dueAt": "2026-12-12T19:31:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-11T11:03:28+00:00"
+      }
     }
   }
 }
