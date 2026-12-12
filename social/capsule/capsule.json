@@ -22,7 +22,11 @@
       "stato": "pronta",
       "quando": "2026-12-13T20:23",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Paper Grand Hotel"
+      "brano_previsto": "Listino di Natale, versione A, da 0 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-a-000.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap01",
@@ -44,7 +48,11 @@
       "stato": "pronta",
       "quando": "2026-12-16T19:44",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Distant Glow of Morning Rooms"
+      "brano_previsto": "Listino di Natale, versione B, da 15.5 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-b-155.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap09",
@@ -66,7 +74,11 @@
       "stato": "pronta",
       "quando": "2026-12-17T19:26",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Between Quiet Walls"
+      "brano_previsto": "Listino di Natale, versione A, da 19.5 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-a-195.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap04",
@@ -88,7 +100,11 @@
       "y_aggancio": 1010,
       "quando": "2026-12-19T17:18",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Distant Room Glow"
+      "brano_previsto": "Listino di Natale, versione B, da 36 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-b-360.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap08",
@@ -109,7 +125,11 @@
       "stato": "pronta",
       "quando": "2026-12-20T20:11",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Paper Grand Hotel"
+      "brano_previsto": "Listino di Natale, versione A, da 35 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-a-350.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap05",
@@ -155,7 +175,11 @@
       "stato": "pronta",
       "quando": "2026-12-22T19:33",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Between Quiet Walls"
+      "brano_previsto": "Listino di Natale, versione B, da 54 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-b-540.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap02",
@@ -177,7 +201,11 @@
       "stato": "pronta",
       "quando": "2026-12-24T19:18",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "First Light Through Quiet Walls"
+      "brano_previsto": "Listino di Natale, versione A, da 51 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-a-510.m4a",
+        "da": 0
+      }
     },
     {
       "id": "cap10",
@@ -222,7 +250,11 @@
       "stato": "pronta",
       "quando": "2026-12-29T19:29",
       "trial": "SS_PERFORMANCE",
-      "brano_previsto": "Evening Room Haze"
+      "brano_previsto": "Listino di Natale, versione B, da 0 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
+      "audio": {
+        "file": "listino-natale-b-000.m4a",
+        "da": 0
+      }
     }
   ]
 }
