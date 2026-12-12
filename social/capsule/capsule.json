@@ -19,7 +19,7 @@
         "da": 0.8
       },
       "didascalia": "Vuoto a rendere, di D. Iasio. È la prima riga.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-13T20:23",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione A, da 0 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -45,7 +45,7 @@
         "da": 0.6
       },
       "didascalia": "Invia senza aggiungere una parola.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-16T19:44",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione B, da 15.5 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -71,7 +71,7 @@
         "da": 0.6
       },
       "didascalia": "Regola valida in tutto il Cantone.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-17T19:26",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione A, da 19.5 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -96,7 +96,7 @@
         "immagine": "social/img/scene/Vuoto_cane-monitor_9x16.jpg"
       },
       "didascalia": "Sai già a chi mandarlo.",
-      "stato": "pronta",
+      "stato": "approvata",
       "y_aggancio": 1010,
       "quando": "2026-12-19T17:18",
       "trial": "SS_PERFORMANCE",
@@ -122,7 +122,7 @@
         "immagine": "social/img/scene/Vuoto_wifi_9x16.jpg"
       },
       "didascalia": "Vuoto a rendere, di D. Iasio. Senza calzini.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-20T20:11",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione A, da 35 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -172,7 +172,7 @@
         "da": 0.6
       },
       "didascalia": "Avevi ragione tu. Purtroppo.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-22T19:33",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione B, da 54 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -198,7 +198,7 @@
         "da": 0.3
       },
       "didascalia": "Una telefonata costa meno di un regalo.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-24T19:18",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione A, da 51 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
@@ -247,7 +247,7 @@
         "da": 0.6
       },
       "didascalia": "Ognuno ha il suo Orelli in ufficio.",
-      "stato": "pronta",
+      "stato": "approvata",
       "quando": "2026-12-29T19:29",
       "trial": "SS_PERFORMANCE",
       "brano_previsto": "Listino di Natale, versione B, da 0 s (MusicAI 12.12.2026, licenza commerciale in Drive)",
