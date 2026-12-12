@@ -1,13 +1,12 @@
-"""Rubrica «Citazioni D. Iasio»: variabili dei Reel e voci del calendario.
+"""Rubrica «Citazioni D. Iasio»: voci del calendario.
 
 Legge social/citazioni/citazioni.json e, nell'ordine del file, assegna una sera a ogni frase dal giorno «inizio» (dal 15/12/2026 solo martedi, giovedi e sabato: campo «cadenza»):
-Reel alle 23:10 (Instagram e Facebook) e, nella stessa esecuzione, la Storia della stessa frase (campo "poi"
-del Reel); l'orario 23:13 della Storia serve solo da ripiego se il Reel non esce.
+Reel alle 23:10 (Instagram e Facebook); fino a «storie_fino» anche la Storia della stessa frase (campo "poi").
+Campo «destinatario»: riga «Mandala a chi…» in apertura della didascalia (prova di gennaio 2027).
 
 Uso (dalla radice del repo):
-  python3 social/tools/citazioni.py --vars        # scrive social/reels-src/vars/qNN-*.json
-  python3 social/tools/citazioni.py --calendar    # aggiunge o aggiorna le voci qNN nel calendario (non tocca le pubblicate)
-Render: social/reels-src/render-citazioni.sh (vedi README dei Reel).
+  python3 social/tools/citazioni.py --calendar    # aggiunge o aggiorna le voci qNN da uscire (le uscite stanno in social/archivio/)
+Video: sul PC, C:\\Users\\krast\\video-tools\\lavori\\Citazioni (cit_serie.py, STILE=v3, LOOP=1).
 """
 import json, sys
 from datetime import date, timedelta
@@ -17,7 +16,6 @@ ROOT = Path(__file__).resolve().parents[2]
 DATI = ROOT / "social" / "citazioni" / "citazioni.json"
 CAL = ROOT / "social" / "calendar.json"
 PUB = ROOT / "social" / "published.json"
-VARS = ROOT / "social" / "reels-src" / "vars"
 
 LIBRI = {
     "bug": ("Il Bug della Trasparenza", "bug", "B0HLN2VSJP", ["#NoirItaliano", "#LetteraturaNoir"]),
@@ -95,12 +93,6 @@ def didascalia(n, c, fb, app=APPUNTAMENTO):
     return "\n".join(righe) + "\n\n" + " ".join(tag(n, c, fb))
 
 
-def scrivi_vars(d):
-    for n, pid, _, c in voci(d):
-        v = {"quote": c["testo"], "emphasis": c["enfasi"], "num": f"N. {n:02d}"}
-        (VARS / f"{pid}.json").write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("variabili scritte")
-
 
 def con_storia(d, g):
     """Vero se la sera g ha anche la Storia della frase: solo fino a «storie_fino» (decisione di Davide del 12/12/2026)."""
@@ -137,7 +129,8 @@ def calendario(d):
     ids = {p["id"] for p in nuove} | {pid.replace("-", "s-", 1) for _, pid, g, _ in voci(d) if not con_storia(d, g)}
     tenute = [p for p in cal["post"] if p["id"] not in ids or p["id"] in pub]
     gia = {p["id"] for p in tenute}
-    cal["post"] = sorted(tenute + [p for p in nuove if p["id"] not in gia], key=lambda x: x["quando"])
+    # le voci già uscite stanno in social/archivio/ (pulizia del 12/12/2026): non si rimettono in calendario
+    cal["post"] = sorted(tenute + [p for p in nuove if p["id"] not in gia and p["id"] not in pub], key=lambda x: x["quando"])
     txt = json.dumps(cal, indent=2, ensure_ascii=False) + "\n"
     CAL.write_bytes((txt.replace("\n", "\r\n") if crlf else txt).encode("utf-8"))
     print(f"calendario: {len(nuove)} voci della rubrica, {len(cal['post'])} in tutto")
@@ -145,7 +138,5 @@ def calendario(d):
 
 if __name__ == "__main__":
     d = carica()
-    if "--vars" in sys.argv:
-        scrivi_vars(d)
     if "--calendar" in sys.argv:
         calendario(d)

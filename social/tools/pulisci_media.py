@@ -60,7 +60,12 @@ def main():
                     pass
         return t
     sito = leggi(f for f in tracciati if f.endswith(SITO) and not f.startswith("social/"))
-    testi = leggi(f for f in tracciati if f.endswith(TESTO) and f not in ("social/calendar.json", "social/published.json"))
+    testi = leggi(f for f in tracciati if f.endswith(TESTO) and f not in ("social/calendar.json", "social/published.json")
+                  and not f.startswith("social/archivio/"))   # l'archivio delle voci uscite non tiene in vita i loro media
+    # dal 12/12/2026: si tengono sempre gli sfondi riusabili e i video delle capsule ancora in banca
+    capsule = json.load(open("social/capsule/capsule.json", encoding="utf-8"))["capsule"]
+    serve.update(f"social/video/{c['id']}-{c['slug']}.mp4" for c in capsule)
+    serve.update(f for f in tracciati if f.startswith("social/img/scene/"))
     via, tot = [], 0
     for f in sorted(media):
         if f in serve:
