@@ -287,6 +287,13 @@ def publish_instagram(p, media_url, token, al=None):
         return {"media_id": media, "link": link}
     if is_reel(p):
         params = {"media_type": "REELS", "video_url": media_url, "caption": p["didascalia"], "share_to_feed": "true"}
+        if p.get("trial"):
+            # Trial Reel (Capsule Dark-Social, 11/12/2026): esce solo a chi non segue il profilo.
+            # graduation_strategy: MANUAL (si promuove dall'app) o SS_PERFORMANCE (Instagram lo promuove se va bene).
+            params["trial_params"] = json.dumps({"graduation_strategy": p["trial"]})
+            params.pop("share_to_feed")
+        if p.get("audio_nome"):                    # nome dell'audio originale (audio_name; Instagram lo accetta una volta sola)
+            params["audio_name"] = p["audio_nome"]
         if p.get("miniatura_ms") is not None:      # fotogramma usato come miniatura (millisecondi)
             params["thumb_offset"] = str(int(p["miniatura_ms"]))
         tries, wait = 60, 5          # i video richiedono più tempo di elaborazione
