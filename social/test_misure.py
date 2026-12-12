@@ -68,5 +68,30 @@ class Misure(unittest.TestCase):
         self.assertEqual(misure.serie("asmr1-aritmetica-mandarino"), "ASMR"); self.assertEqual(misure.serie("vn1-vuoto-wifi"), "Voce narrante"); self.assertEqual(misure.serie("vl5-vuoto-modulo"), "Reel Vuoto")
 
 
+    def test_serie_nuove(self):
+        self.assertEqual(misure.serie("qr12-frasi-dicembre"), "Le frasi del mese")
+        self.assertEqual(misure.serie("q64-cugini"), "Frase con destinatario")      # prova di gennaio 2027
+        self.assertEqual(misure.serie("q63-immobili"), "Frase delle 23:10")
+
+    def test_facebook_separato(self):
+        cal = {"post": [{"id": "r08-oblio-listino", "tipo": "reel"}, {"id": "q01-mutuo", "tipo": "reel"}]}
+        stato = {"r08-oblio-listino": {"facebook": {"post_id": "55", "ora_utc": "2026-12-14T11:53:00+00:00"}},
+                 "q01-mutuo": {"instagram": {"media_id": "1", "ora_utc": "2026-11-10T11:00:00+00:00"}, "facebook": {"post_id": "66", "ora_utc": "2026-11-10T11:00:05+00:00"}}}
+
+        def call(base, method, path, token, params=None):
+            if path.endswith("video_insights"):
+                return {"data": [{"name": "total_video_views", "values": [{"value": 300 if path.startswith("55") else 80}]}]}
+            return {"data": [{"name": "reach", "values": [{"value": 120}]}]}
+        adesso = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+        post, err = misure.aggiorna(cal, stato, {}, "tok", adesso, call=call)
+        err += misure.aggiorna_fb(cal, stato, post, "tokfb", adesso, call=call)
+        self.assertEqual(err, [])
+        self.assertEqual(post["r08-oblio-listino"]["facebook"], {"views": 300}); self.assertNotIn("reach", post["r08-oblio-listino"])
+        self.assertEqual(post["q01-mutuo"]["facebook"], {"views": 80}); self.assertEqual(post["q01-mutuo"]["reach"], 120)
+        t = misure.rapporto({"aggiornato": adesso.isoformat(), "post": post, "profilo": [], "errori": []})
+        self.assertIn("Facebook: visualizzazioni dei Reel", t); self.assertIn("| r08-oblio-listino | 2026-12-14 | 300 | – |", t)
+        self.assertIn("Post misurati", t)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -32,6 +32,8 @@ jobs:
       - name: Leggi gli Insights
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}   # dal 12/12/2026: visualizzazioni dei Reel della Pagina, separate da Instagram
+          FB_PAGE_ID: "1377129402146055"
           TUTTI: ${{ github.event.inputs.tutti }}
         run: |
           args=""

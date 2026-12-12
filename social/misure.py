@@ -6,6 +6,10 @@ Scrive social/misure.json (dati) e social/MISURE.md (tabelle leggibili). Non pub
 
 Variabili d'ambiente:
   IG_ACCESS_TOKEN   lo stesso token di publish.py; serve il permesso instagram_business_manage_insights.
+  FB_PAGE_TOKEN, FB_PAGE_ID   facoltativi (dal 12/12/2026): visualizzazioni dei Reel della Pagina Facebook, tenute separate
+                    da Instagram. Senza, la parte Facebook si salta.
+
+Le Storie non si misurano: Instagram dà i loro Insights solo per 24 ore, e questo job gira una volta a settimana.
 
 Uso:
   python3 social/misure.py            # aggiorna i post degli ultimi 35 giorni e quelli mai misurati
@@ -30,7 +34,7 @@ OUT_JSON, OUT_MD = ROOT / "misure.json", ROOT / "MISURE.md"
 GIORNI = 35
 COMUNI = ["reach", "likes", "comments", "shares", "saved", "total_interactions", "views"]
 REEL = COMUNI + ["ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
-SERIE = [("cap", "Capsule"), ("q", "Frase delle 23:10"), ("asmr", "ASMR"), ("vn", "Voce narrante"), ("mt", "Moduli ticinesi"), ("pb", "La puntata"), ("mu", "Musica"), ("vl", "Reel Vuoto"),
+SERIE = [("cap", "Capsule"), ("qr", "Le frasi del mese"), ("q", "Frase delle 23:10"), ("asmr", "ASMR"), ("vn", "Voce narrante"), ("mt", "Moduli ticinesi"), ("pb", "La puntata"), ("mu", "Musica"), ("vl", "Reel Vuoto"),
          ("r", "Reel dei libri"), ("c", "Caroselli"), ("x", "Aritmetica e Vuoto, dicembre"), ("n", "Grafiche Bug/Oblio"), ("d", "Grafiche di dicembre"),
          ("g", "Grafiche Vuoto"), ("a", "Aritmetica, lancio"), ("v", "Vuoto, lancio")]
 
@@ -39,9 +43,23 @@ class SenzaPermesso(Exception):
     pass
 
 
+def destinatari():
+    """Slug delle frasi della prova «Mandala a chi…» (gennaio 2027, campo «destinatario» di citazioni.json)."""
+    try:
+        cit = json.loads((ROOT / "citazioni" / "citazioni.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    return {c["slug"] for c in cit.get("citazioni", []) if c.get("destinatario")}
+
+
+DESTINATARI = destinatari()
+
+
 def serie(pid):
     for pref, nome in SERIE:
-        if pid.startswith(pref) and (len(pid) == len(pref) or not pid[len(pref)].isalpha() or pref in ("cap", "asmr", "vn", "mt", "pb", "mu", "vl")):
+        if pid.startswith(pref) and (len(pid) == len(pref) or not pid[len(pref)].isalpha() or pref in ("cap", "asmr", "vn", "mt", "pb", "mu", "vl", "qr")):
+            if nome == "Frase delle 23:10" and pid.split("-", 1)[-1] in DESTINATARI:
+                return "Frase con destinatario"
             return nome
     return "Altro"
 
@@ -103,6 +121,44 @@ def aggiorna(cal, stato, vecchie, token, adesso, tutti=False, call=None):
     return post, errori
 
 
+def leggi_fb(video_id, token, call=None):
+    """Visualizzazioni di un Reel della Pagina Facebook (dal 12/12/2026). Ritorna un intero o None."""
+    call = call or publish.call
+    for metriche in ("blue_reels_play_count,total_video_views", "total_video_views"):
+        try:
+            r = call(publish.FB_API, "GET", f"{video_id}/video_insights", token, {"metric": metriche})
+        except publish.ApiError:
+            continue
+        valori = {m["name"]: (m.get("values") or [{}])[0].get("value") for m in r.get("data", [])}
+        for k in ("blue_reels_play_count", "total_video_views"):
+            if isinstance(valori.get(k), int):
+                return valori[k]
+    return None
+
+
+def aggiorna_fb(cal, stato, post, token, adesso, tutti=False, call=None):
+    """Aggiunge a ogni Reel uscito su Facebook la voce «facebook»: {"views": n}. I Reel solo Facebook entrano con tipo e serie
+    ma senza «reach» (che è di Instagram), così le tabelle di Instagram non cambiano."""
+    tipi = {p["id"]: p.get("tipo", "immagine") for p in cal["post"]}
+    errori = []
+    for pid, s in stato.items():
+        fb = s.get("facebook") or {}
+        vid, ora = fb.get("post_id"), fb.get("ora_utc")
+        if not vid or not ora or tipi.get(pid) != "reel":
+            continue
+        m = post.get(pid)
+        if not tutti and m and "facebook" in m and adesso - datetime.fromisoformat(ora) > timedelta(days=GIORNI):
+            continue
+        v = leggi_fb(vid, token, call)
+        if v is None:
+            errori.append(f"{pid}: Facebook non letto")
+            continue
+        if m is None:
+            m = post[pid] = {"tipo": "reel", "serie": serie(pid), "libro": libro(pid), "uscito": ora, "link": fb.get("link", "")}
+        m["facebook"] = {"views": v}
+    return errori
+
+
 def pct(a, b):
     return f"{100 * a / b:.1f}%" if b else "–"
 
@@ -122,6 +178,8 @@ def rapporto(dati):
     if dati.get("profilo"):
         L.append("## Profilo\n\n" + tabella([(x["giorno"], x.get("follower", "–"), x.get("contenuti", "–")) for x in dati["profilo"][-12:]],
                                             ["Giorno", "Follower", "Contenuti"]) + "\n")
+    tutti_post = post
+    post = {k: v for k, v in post.items() if "reach" in v}      # le tabelle di Instagram: solo i contenuti usciti su Instagram
     gruppi = defaultdict(list)
     for pid, m in post.items():
         gruppi[m.get("serie", "Altro")].append(m)
@@ -131,6 +189,21 @@ def rapporto(dati):
         vm = [x["ig_reels_avg_watch_time"] / 1000 for x in ms if x.get("ig_reels_avg_watch_time")]
         righe.append((nome, n, round(cop / n), pct(inv, cop), pct(sal, cop), f"{sum(vm) / len(vm):.1f} s" if vm else "–"))
     L.append("## Per serie (media a post)\n\n" + tabella(righe, ["Serie", "Post", "Copertura media", "Invii / copertura", "Salvataggi / copertura", "Visione media"]) + "\n")
+    confronto = [r for r in righe if r[0] in ("Capsule", "Frase delle 23:10", "Frase con destinatario", "Le frasi del mese")]
+    if len(confronto) > 1:
+        L.append("## Capsule e rubrica a confronto\n\nIl segnale da far crescere sono gli invii (decisione del 12/12/2026): "
+                 "soglia delle capsule 0,5% di invii sulla copertura.\n\n" + tabella(confronto, ["Serie", "Post", "Copertura media", "Invii / copertura", "Salvataggi / copertura", "Visione media"]) + "\n")
+    fbr = [(pid, m) for pid, m in tutti_post.items() if (m.get("facebook") or {}).get("views") is not None]
+    if fbr:
+        gf = defaultdict(list)
+        for pid, m in fbr:
+            gf[m.get("serie", "Altro")].append(m["facebook"]["views"])
+        L.append("## Facebook: visualizzazioni dei Reel\n\nTenute separate da Instagram (dal 12/12/2026). Su Facebook escono i Reel promozionali dei libri.\n\n"
+                 + tabella([(k, len(v), round(sum(v) / len(v))) for k, v in sorted(gf.items(), key=lambda kv: -sum(kv[1]) / len(kv[1]))],
+                           ["Serie", "Reel", "Visualizzazioni medie"]) + "\n")
+        top = sorted(fbr, key=lambda x: -x[1]["facebook"]["views"])[:10]
+        L.append("### I 10 Reel più visti su Facebook\n\n" + tabella([(pid, m["uscito"][:10], m["facebook"]["views"], m.get("reach", "–")) for pid, m in top],
+                                                                    ["Post", "Uscito", "Visualizzazioni Facebook", "Copertura Instagram"]) + "\n")
     lib = defaultdict(list)
     for m in post.values():
         if m.get("libro"):
@@ -176,6 +249,9 @@ def main():
               "(vedi social/README.md, sezione Misure). Nessun file modificato.")
         print(errori[0])
         sys.exit(1)
+    fb_tok = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    if fb_tok and os.environ.get("FB_PAGE_ID", "").strip():
+        errori += aggiorna_fb(cal, stato, post, publish.fb_token(), adesso, a.tutti)
     profilo = list(vecchie.get("profilo", []))
     try:
         me = publish.call(publish.IG_API, "GET", "me", token, {"fields": "followers_count,media_count"})
@@ -186,7 +262,7 @@ def main():
     dati = {"aggiornato": adesso.isoformat(), "profilo": profilo, "post": post, "errori": errori}
     OUT_JSON.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     OUT_MD.write_text(rapporto(dati), encoding="utf-8")
-    print(f"Misurati {len(post)} post, {len(errori)} non letti. Scritti {OUT_JSON.name} e {OUT_MD.name}.")
+    print(f"Misurati {len(post)} contenuti, {len(errori)} non letti. Scritti {OUT_JSON.name} e {OUT_MD.name}.")
 
 
 if __name__ == "__main__":

@@ -21,6 +21,11 @@ def rubrica(pid):
     return RUBRICA.match(pid) is not None
 
 
+def raccolta(pid):
+    """Carosello «Le frasi del mese» (qrMM-, dal 12/12/2026): come la rubrica, niente pubblicità ai libri."""
+    return re.match(r"^qr\d\d-", pid) is not None
+
+
 def tiktok(p):
     """Post solo TikTok (dal 12/10/2026): li pubblica Buffer all'orario esatto, fuori dalle finestre di cron-job.org."""
     return p.get("piattaforme") == ["tiktok"]
@@ -88,6 +93,10 @@ class RubricaCitazioni(unittest.TestCase):
     def setUp(self):
         cal = json.loads((DIR / "calendar.json").read_text(encoding="utf-8"))
         self.q = [p for p in cal["post"] if rubrica(p["id"])]
+        cit = json.loads((DIR / "citazioni" / "citazioni.json").read_text(encoding="utf-8"))
+        # dal 15/12/2026 il Reel esce senza la Storia che lo ripete (decisione di Davide del 12/12/2026)
+        self.storie_fino = cit.get("storie_fino", "9999-12-31")
+        self.destinatari = {c["slug"]: c["destinatario"] for c in cit["citazioni"] if c.get("destinatario")}
 
     def test_orari_fissi(self):
         for p in self.q:
@@ -100,7 +109,8 @@ class RubricaCitazioni(unittest.TestCase):
         for p in self.q:
             per_giorno.setdefault(p["quando"][:10], []).append(p["tipo"])
         for g, tipi in per_giorno.items():
-            self.assertEqual(sorted(tipi), ["reel", "storia"], f"{g}: {tipi}")
+            atteso = ["reel", "storia"] if g <= self.storie_fino else ["reel"]
+            self.assertEqual(sorted(tipi), atteso, f"{g}: {tipi}")
 
     def test_i_file_esistono(self):
         for p in self.q:
@@ -112,7 +122,9 @@ class RubricaCitazioni(unittest.TestCase):
     def test_ogni_reel_porta_la_sua_storia(self):
         ids = {p["id"]: p for p in self.q}
         for p in self.q:
-            if p["tipo"] == "reel":
+            if p["tipo"] == "reel" and p["quando"][:10] > self.storie_fino:
+                self.assertNotIn("poi", p, f"{p['id']}: dopo il {self.storie_fino} il Reel esce senza Storia")
+            elif p["tipo"] == "reel":
                 s = ids.get(p.get("poi", ""))
                 self.assertIsNotNone(s, f"{p['id']}: manca il campo poi con la Storia")
                 self.assertEqual(s["tipo"], "storia", p["id"])
@@ -125,6 +137,27 @@ class RubricaCitazioni(unittest.TestCase):
                     self.assertIn("— D. Iasio", p[k], f"{p['id']} {k}: manca la firma")
                     if file_serve(p):   # le frasi già uscite restano come sono
                         self.assertNotRegex(p[k], r"amazon\.it|Kindle|link in bio", f"{p['id']} {k}: la rubrica non fa pubblicità ai libri (31/10/2026)")
+
+
+    def test_destinatario_in_apertura(self):
+        """Prova di gennaio 2027: le frasi con «destinatario» aprono la didascalia con quella riga, le altre no."""
+        for p in self.q:
+            if p["tipo"] != "reel":
+                continue
+            d = self.destinatari.get(p["id"].split("-", 1)[1])
+            for k in ("didascalia", "didascalia_fb"):
+                if d:
+                    self.assertTrue(p[k].startswith(d + "\n"), f"{p['id']} {k}: manca la riga «{d}»")
+                else:
+                    self.assertFalse(p[k].startswith("Mandala"), f"{p['id']} {k}: riga destinatario non prevista")
+
+
+class RaccolteDellaRubrica(unittest.TestCase):
+    def test_firma_e_niente_pubblicita(self):
+        for pid, piatt, testo in didascalie():
+            if raccolta(pid):
+                self.assertEqual(testo.count("— D. Iasio"), 1, f"{pid} {piatt}: la firma va una volta")
+                self.assertNotRegex(testo, r"amazon\.it|Kindle|link in bio", f"{pid} {piatt}: niente pubblicità ai libri")
 
 
 class TikTok(unittest.TestCase):
@@ -220,7 +253,7 @@ class RigaKindle(unittest.TestCase):
         """Dal 5/10/2026 ogni didascalia non pubblicata chiude con la riga sulla disponibilita su Amazon Kindle."""
         da_dal = {pid for pid, _ in da_controllare()}
         for pid, piatt, testo in didascalie():
-            if pid not in da_dal:
+            if pid not in da_dal or raccolta(pid):
                 continue
             self.assertIn("Amazon Kindle", testo, f"{pid} {piatt}: manca la riga su Amazon Kindle")
 
@@ -228,7 +261,7 @@ class RigaKindle(unittest.TestCase):
         """Su Facebook ogni post non ancora pubblicato porta il link alla scheda Amazon."""
         da_dal = {pid for pid, _ in da_controllare()}
         for pid, piatt, testo in didascalie():
-            if piatt == "facebook" and pid in da_dal and not re.search(r"vuoto|^v0[123]-", pid):   # i post di Vuoto hanno la regola propria in LancioVuoto
+            if piatt == "facebook" and pid in da_dal and not raccolta(pid) and not re.search(r"vuoto|^v0[123]-", pid):   # i post di Vuoto hanno la regola propria in LancioVuoto
                 self.assertIn("amazon.it/dp/", testo, f"{pid} Facebook: manca il link Amazon")
 
 
