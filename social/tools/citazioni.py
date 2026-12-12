@@ -89,6 +89,9 @@ def didascalia(n, c, fb, app=APPUNTAMENTO):
     # Dal 31/10/2026 (scelta dell'autore) le frasi delle 23:10 sono pensieri a sé, non pubblicità ai libri:
     # niente titolo, link o riga Kindle; solo la frase, la firma e l'appuntamento.
     righe = [f"«{c['testo']}»", "— D. Iasio", "", app]
+    # Prova di gennaio 2027 (12/12/2026): le frasi con «destinatario» aprono con la riga «Mandala a chi…»
+    if c.get("destinatario"):
+        righe = [c["destinatario"], ""] + righe
     return "\n".join(righe) + "\n\n" + " ".join(tag(n, c, fb))
 
 
@@ -97,6 +100,12 @@ def scrivi_vars(d):
         v = {"quote": c["testo"], "emphasis": c["enfasi"], "num": f"N. {n:02d}"}
         (VARS / f"{pid}.json").write_text(json.dumps(v, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("variabili scritte")
+
+
+def con_storia(d, g):
+    """Vero se la sera g ha anche la Storia della frase: solo fino a «storie_fino» (decisione di Davide del 12/12/2026)."""
+    fino = d.get("storie_fino")
+    return not fino or g <= date.fromisoformat(fino)
 
 
 def calendario(d):
@@ -110,6 +119,11 @@ def calendario(d):
         reel = {"id": pid, "tipo": "reel", "quando": f"{g.isoformat()}T{d['ora_reel']}",
                 "segmento": "Reel · Citazioni D. Iasio", "video": f"social/video/{pid}.mp4", "miniatura_ms": 12500,
                 "didascalia": didascalia(n, c, False, appuntamento(d, g)), "didascalia_fb": didascalia(n, c, True, appuntamento(d, g)), "poi": sid}
+        if not con_storia(d, g):
+            # dal 15/12/2026 (decisione di Davide del 12/12) il Reel esce senza la Storia che lo ripete
+            del reel["poi"]
+            nuove.append(reel)
+            continue
         storia = {"id": sid, "tipo": "storia", "quando": f"{g.isoformat()}T{d['ora_storia']}",
                   "segmento": "Storia · Citazioni D. Iasio", "immagine": f"social/img/story/{pid}.jpg"}
         nuove += [reel, storia]
@@ -120,7 +134,7 @@ def calendario(d):
         for campo in ("miniatura_ms", "piattaforme"):
             if campo in vecchie.get(p["id"], {}):
                 p[campo] = vecchie[p["id"]][campo]
-    ids = {p["id"] for p in nuove}
+    ids = {p["id"] for p in nuove} | {pid.replace("-", "s-", 1) for _, pid, g, _ in voci(d) if not con_storia(d, g)}
     tenute = [p for p in cal["post"] if p["id"] not in ids or p["id"] in pub]
     gia = {p["id"] for p in tenute}
     cal["post"] = sorted(tenute + [p for p in nuove if p["id"] not in gia], key=lambda x: x["quando"])
