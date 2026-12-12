@@ -1,8 +1,8 @@
 # Pubblicazione automatica su Instagram e Facebook
 
-Account Instagram `@_d.iasio_` (prima `@d.iasio.libri`) e Pagina Facebook "D. Iasio". Calendario dal 30 settembre al 31 dicembre 2026: Reel, grafiche singole e caroselli (vedi `STRATEGIA.md`).
+Account Instagram `@_d.iasio_`, Pagina Facebook "D. Iasio" e TikTok `@d.diasio` (via Buffer). Cosa esce e perché: `STRATEGIA.md`.
 
-Contenuto della cartella: `calendar.json` (calendario), `img/` (grafiche), `video/` (Reel), `publish.py` (pubblicazione), `tools/` (generatori delle grafiche), `kit/` (Goodreads, aNobii, contatore visite), `reels-src/` (progetto HyperFrames dei Reel: una composizione con variabili, un file `vars/*.json` per Reel).
+Contenuto della cartella: `calendar.json` (solo i contenuti da uscire), `published.json` (stato), `img/` e `video/` (media dei contenuti da uscire; `img/scene/` sfondi riusabili, `img/raccolte/` caroselli del mese), `publish.py` (pubblicazione), `misure.py` (Insights), `capsule/` (Capsule Dark-Social), `citazioni/` (rubrica 23:10), `tools/` (`citazioni.py`, `frasi_del_mese.py`, `pulisci_media.py`), `kit/` (Goodreads, aNobii, contatore visite), `archivio/` (calendario già uscito e strategia 2026).
 
 ## Come funziona
 
@@ -39,13 +39,13 @@ L'ID dell'account Instagram non serve come Secret: lo script lo ricava dal token
 
 Meta for Developers → app "Libri Diasio Social" → Casi d'uso → API con Instagram Login → Genera token, e aggiorna il Secret `IG_ACCESS_TOKEN`. Il rinnovo automatico (`social-token`, il 1° di ogni mese) usa `graph.instagram.com/refresh_access_token`.
 
-## Caroselli e grafiche di novembre-dicembre
+## Generatori
 
-`social/tools/carousels.py` contiene testi e slide (le citazioni sono testuali dalle Puntate 1). Da `social/tools`: `python carousel.py` rende le slide con Chromium (stesso stile e font dei Reel; `pip install playwright`, poi `playwright install chromium` oppure `CHROMIUM_PATH=/percorso/chrome`), `python carousel.py --calendar` aggiunge le voci a `calendar.json`. Le Storie si rendono con lo stesso comando (`carousel.py`, voci con `story(...)`). I Reel r07-r23 si aggiungono con `python reels_calendar.py`, i post di testo con `python texts_calendar.py` (render con `reels-src/render-all.sh`). Test con API simulate: `python3 -m unittest social/test_publish.py`.
-
-## Rigenerare le grafiche del 4 ottobre-26 novembre
-
-`cd social/tools && python generate.py` (serve Pillow e i font di Windows: Arial Narrow Bold, Georgia, Consolas). I testi sono in `tools/posts.py`; poi aggiorna `calendar.json`.
+- Rubrica 23:10: `python3 social/tools/citazioni.py --calendar` (idempotente; i video si fanno sul PC, `video-tools\lavori\Citazioni`).
+- Carosello «Le frasi del mese»: `python3 social/tools/frasi_del_mese.py <mese> qNN qNN …`, poi la voce `qrMM-…` in `calendar.json`.
+- Capsule: `python3 social/capsule/capsula.py render|foglio|calendario` (vedi `capsule/README.md`).
+- Dopo ogni serie: `python3 social/tools/pulisci_media.py` (prima copia in Drive, poi `--rimuovi`).
+- Test con API simulate: `python3 -m unittest social/test_calendario.py social/test_publish.py social/test_misure.py social/test_capsule.py`.
 
 ## Limiti
 
@@ -58,6 +58,6 @@ Meta for Developers → app "Libri Diasio Social" → Casi d'uso → API con Ins
 `social/misure.py` legge da Instagram gli Insights di ogni post uscito (copertura, like, invii, salvataggi, visualizzazioni e, per i Reel, tempo medio di visione) e scrive `social/misure.json` e `social/MISURE.md`. Il workflow `social-misure` lo lancia ogni lunedì mattina; si può avviare a mano da Actions («Run workflow», con «tutti» per rileggere anche i post vecchi).
 
 - Non pubblica e non modifica nulla su Instagram.
-- Le Storie non si misurano (scadono dopo 24 ore), i post solo Facebook nemmeno.
+- Le Storie non si misurano (scadono dopo 24 ore). Dal 12/12/2026 si leggono anche le visualizzazioni dei Reel della Pagina Facebook (`FB_PAGE_TOKEN`), tenute separate da Instagram.
 - Serve il permesso `instagram_business_manage_insights` sul token `IG_ACCESS_TOKEN`. Se manca, il job si ferma con un errore chiaro e non scrive file: va rigenerato il token dall'app Meta con quel permesso e salvato di nuovo nel Secret.
 - `MISURE.md` raggruppa per serie (frase delle 23:10, ASMR, Moduli ticinesi, La puntata, Musica, Reel dei libri…) e per libro: è la base per decidere cosa tenere nel calendario.

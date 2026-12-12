@@ -96,8 +96,18 @@ def leggi(media_id, tipo, token, call=None):
     return out
 
 
+def tipi_di(cal):
+    """Tipo di ogni post: dal calendario e dall'archivio delle voci già uscite (pulizia del 12/12/2026)."""
+    tipi = {}
+    arch = ROOT / "archivio" / "calendario-uscito-2026.json"
+    if arch.exists():
+        tipi.update({p["id"]: p.get("tipo", "immagine") for p in json.loads(arch.read_text(encoding="utf-8"))["post"]})
+    tipi.update({p["id"]: p.get("tipo", "immagine") for p in cal["post"]})
+    return tipi
+
+
 def aggiorna(cal, stato, vecchie, token, adesso, tutti=False, call=None):
-    tipi = {p["id"]: p.get("tipo", "immagine") for p in cal["post"]}
+    tipi = tipi_di(cal)
     post = dict(vecchie.get("post", {}))
     errori = []
     for pid, s in stato.items():
@@ -139,7 +149,7 @@ def leggi_fb(video_id, token, call=None):
 def aggiorna_fb(cal, stato, post, token, adesso, tutti=False, call=None):
     """Aggiunge a ogni Reel uscito su Facebook la voce «facebook»: {"views": n}. I Reel solo Facebook entrano con tipo e serie
     ma senza «reach» (che è di Instagram), così le tabelle di Instagram non cambiano."""
-    tipi = {p["id"]: p.get("tipo", "immagine") for p in cal["post"]}
+    tipi = tipi_di(cal)
     errori = []
     for pid, s in stato.items():
         fb = s.get("facebook") or {}
