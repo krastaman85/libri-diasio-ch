@@ -3206,6 +3206,20 @@
         "link": "https://www.instagram.com/stories/_d.iasio_/4050078594609416987",
         "ora_utc": "2026-12-11T22:10:22+00:00"
       }
+    },
+    "mu16t-qm-sipario": {
+      "tiktok": {
+        "buffer_post_id": "6b1d0a176424bceeb207cd03",
+        "dueAt": "2026-12-13T19:16:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-12T08:47:18+00:00"
+      },
+      "youtube": {
+        "buffer_post_id": "6b1d0a18e4127730e14e7330",
+        "dueAt": "2026-12-13T19:16:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-12T08:47:18+00:00"
+      }
     }
   }
 }
