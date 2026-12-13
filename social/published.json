@@ -3275,6 +3275,25 @@
         "link": "https://www.instagram.com/reel/Dg5oQFTB-N-/",
         "ora_utc": "2026-12-13T19:28:19+00:00"
       }
+    },
+    "q52-ceresio": {
+      "instagram": {
+        "media_id": "18117909634869502",
+        "link": "https://www.instagram.com/reel/Dg56PUZOoOF/",
+        "ora_utc": "2026-12-13T22:10:09+00:00"
+      },
+      "facebook": {
+        "post_id": "1511091494223827",
+        "link": "https://www.facebook.com/1511091494223827",
+        "ora_utc": "2026-12-13T22:10:12+00:00"
+      }
+    },
+    "q52s-ceresio": {
+      "instagram": {
+        "media_id": "18391484503237568",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4051528150978920643",
+        "ora_utc": "2026-12-13T22:10:23+00:00"
+      }
     }
   }
 }
