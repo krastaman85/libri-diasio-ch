@@ -3302,6 +3302,13 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-14T11:03:01+00:00"
       }
+    },
+    "r08-oblio-listino": {
+      "facebook": {
+        "post_id": "1884474056196329",
+        "link": "https://www.facebook.com/1884474056196329",
+        "ora_utc": "2026-12-14T11:57:57+00:00"
+      }
     }
   }
 }
