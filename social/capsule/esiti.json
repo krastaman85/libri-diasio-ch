@@ -2,10 +2,18 @@
   "cap07-regalo": {
     "uscito": "2026-12-13T19:28:19+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-14T23:00:13+00:00",
+    "letto": "2026-12-16T01:25:04+00:00",
     "link": "https://www.instagram.com/reel/Dg5oQFTB-N-/",
-    "invii_su_copertura": null,
-    "decisione": "in attesa",
+    "reach": 25,
+    "shares": 0,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0,
+    "views": 26,
+    "ig_reels_avg_watch_time": 2122,
+    "reels_skip_rate": 76.9,
+    "invii_su_copertura": 0.0,
+    "decisione": "in osservazione",
     "chiuso": false
   }
 }
