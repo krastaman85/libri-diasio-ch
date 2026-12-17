@@ -3364,6 +3364,14 @@
         "link": "https://www.instagram.com/reel/DhBSEV6v-6A/",
         "ora_utc": "2026-12-16T18:48:19+00:00"
       }
+    },
+    "tsu08-sala-ulivo-fazzoletto": {
+      "tiktok": {
+        "buffer_post_id": "6b23c3b586cd4483c071ce90",
+        "dueAt": "2026-12-18T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-17T11:12:51+00:00"
+      }
     }
   }
 }
