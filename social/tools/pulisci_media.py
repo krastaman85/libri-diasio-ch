@@ -9,12 +9,15 @@ Un file si può togliere se, guardando social/video, social/img e social/audio-n
     stessa regola di pending() in publish.py, TikTok compreso) e il sito non lo usa, oppure
   - non è usato da nessun post e il suo nome non compare in nessun file di testo del repo
     (se uno script lo nomina può essere materiale di partenza: si tiene).
-Non si toglie mai un file usato da un post ancora da pubblicare.
+Non si toglie mai un file usato da un post ancora da pubblicare, né quello di un post già inviato a Buffer
+(TikTok, YouTube Shorts) con l'uscita da meno di 3 giorni o ancora da venire: Buffer scarica il video dal sito
+solo all'ora di uscita (il 12/12/2026 la pulizia ha tolto due video in coda e Buffer non li ha pubblicati).
 I file tolti restano nella cronologia di git; prima di toglierli, copiarli in Drive
 («Archivio media social pubblicati»): la cartella di destinazione la sceglie chi lancia lo script.
 """
 import json
 import os
+from datetime import datetime, timedelta, timezone
 import subprocess
 import sys
 
@@ -46,6 +49,14 @@ def main():
         plats = ["tiktok"] if publish.is_tiktok(p) else ["instagram", "facebook"]
         if publish.pending(p, state, plats) or (p.get("sospeso") and p["id"] not in state["pubblicati"]):
             serve.update(fs)   # i sospesi non sono usciti: si tengono per riusarli (3/11/2026)
+    # post inviati a Buffer (calendario e archivio): il file serve finché Buffer non l'ha pubblicato davvero
+    limite = (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
+    arch_f = "social/archivio/calendario-uscito-2026.json"
+    arch = json.load(open(arch_f, encoding="utf-8")) if os.path.isfile(arch_f) else {"post": []}
+    for p in cal["post"] + (arch["post"] if isinstance(arch, dict) else arch):
+        stato = state["pubblicati"].get(p["id"], {})
+        if any(isinstance(v, dict) and v.get("dueAt", "") >= limite for v in stato.values()):
+            serve.update(file_del_post(p))
     tracciati = subprocess.run(["git", "ls-files", "-z"], capture_output=True, text=True, check=True).stdout.split("\0")
     media = [f for f in tracciati if f.startswith(CARTELLE)]
     # dove cercare i nomi: il sito (che li servirebbe davvero) e tutto il testo del repo

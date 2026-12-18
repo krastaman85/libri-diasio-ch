@@ -3156,15 +3156,17 @@
     "mu17t-qm-prologo": {
       "tiktok": {
         "buffer_post_id": "6b1bd88294a7ff696d71b564",
-        "dueAt": "2026-12-12T19:31:00.000Z",
+        "dueAt": "2026-12-19T19:22:00.000Z",
         "modo": "customScheduled",
-        "ora_utc": "2026-12-11T11:03:28+00:00"
+        "ora_utc": "2026-12-11T11:03:28+00:00",
+        "nota": "non uscito il giorno previsto: video tolto dal repo il 12.12 prima che Buffer lo scaricasse; riprogrammato a mano in Buffer il 18.12.2026"
       },
       "youtube": {
         "buffer_post_id": "6b1bd882baead1aa1bfe2517",
-        "dueAt": "2026-12-12T19:31:00.000Z",
+        "dueAt": "2026-12-19T19:22:00.000Z",
         "modo": "customScheduled",
-        "ora_utc": "2026-12-11T11:03:28+00:00"
+        "ora_utc": "2026-12-11T11:03:28+00:00",
+        "nota": "non uscito il giorno previsto: video tolto dal repo il 12.12 prima che Buffer lo scaricasse; riprogrammato a mano in Buffer il 18.12.2026"
       }
     },
     "pb6-bug-puntata-6": {
@@ -3210,15 +3212,17 @@
     "mu16t-qm-sipario": {
       "tiktok": {
         "buffer_post_id": "6b1d0a176424bceeb207cd03",
-        "dueAt": "2026-12-13T19:16:00.000Z",
+        "dueAt": "2026-12-24T19:09:00.000Z",
         "modo": "customScheduled",
-        "ora_utc": "2026-12-12T08:47:18+00:00"
+        "ora_utc": "2026-12-12T08:47:18+00:00",
+        "nota": "non uscito il giorno previsto: video tolto dal repo il 12.12 prima che Buffer lo scaricasse; riprogrammato a mano in Buffer il 18.12.2026"
       },
       "youtube": {
         "buffer_post_id": "6b1d0a18e4127730e14e7330",
-        "dueAt": "2026-12-13T19:16:00.000Z",
+        "dueAt": "2026-12-24T19:09:00.000Z",
         "modo": "customScheduled",
-        "ora_utc": "2026-12-12T08:47:18+00:00"
+        "ora_utc": "2026-12-12T08:47:18+00:00",
+        "nota": "non uscito il giorno previsto: video tolto dal repo il 12.12 prima che Buffer lo scaricasse; riprogrammato a mano in Buffer il 18.12.2026"
       }
     },
     "mu17-qm-prologo": {
