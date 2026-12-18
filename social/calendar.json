@@ -391,7 +391,8 @@
       "ia": true,
       "didascalia": "Aiutami a fare da solo: il nuovo EP di D.IAsio, cinque brani. Scorri.\n\nPiccoli vandali, Di genitori ignoti, Opera Nazionale, Niente fate, Marchio libero.\n\n«Non ci volevate liberi, ci volevate muti.»\n\nData di uscita in arrivo.\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piace la satira, i romanzi di D. Iasio sono su Amazon Kindle (link in bio).\n\n#RapItaliano #RapConscious #MusicaItaliana #DIAsio #Ticino",
       "didascalia_fb": "Aiutami a fare da solo: il nuovo EP di D.IAsio, cinque brani. Scorri.\n\nPiccoli vandali, Di genitori ignoti, Opera Nazionale, Niente fate, Marchio libero.\n\n«Non ci volevate liberi, ci volevate muti.»\n\nData di uscita in arrivo.\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piace la satira, Vuoto a rendere è su Amazon Kindle: https://www.amazon.it/dp/B0HM4HFK34\n\n#RapItaliano #RapConscious #MusicaItaliana #NuovaMusica #ArtistiEmergenti #DIAsio #Ticino #SvizzeraItaliana #CulturaTicino #RomanzoSatirico",
-      "nota": "carosello creato con video-tools/caroselli/carosello.py; approvato da Davide il 18.12.2026"
+      "nota": "carosello creato con video-tools/caroselli/carosello.py; approvato da Davide il 18.12.2026; sospeso da Davide il 18.12.2026 (EP in attesa)",
+      "sospeso": true
     },
     {
       "id": "cap06-sembra",
