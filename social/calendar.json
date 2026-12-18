@@ -297,6 +297,24 @@
       "didascalia_fb": "«La neutralità, praticata in condominio, consiste nel guardare il pianerottolo andare a fuoco. Assicurandosi che le fiamme non oltrepassino lo zerbino.»\n— D. Iasio\n\nUna frase alle 23:10, il martedì, il giovedì e il sabato.\n\n#RomanzoSatirico #CommediaNera #Ironia #Satira #ScrittoriItaliani #BookstagramItalia #IoLeggo #LibriDaLeggere #SvizzeraItaliana #ScrittoriSvizzeri"
     },
     {
+      "id": "mu22-qm-carosello",
+      "quando": "2026-12-20T12:33",
+      "segmento": "Carosello · Quinta Muraria · album 26.03.2027",
+      "tipo": "carosello",
+      "immagini": [
+        "social/img/nuovi/mu22-qm-carosello-01.jpg",
+        "social/img/nuovi/mu22-qm-carosello-02.jpg",
+        "social/img/nuovi/mu22-qm-carosello-03.jpg",
+        "social/img/nuovi/mu22-qm-carosello-04.jpg",
+        "social/img/nuovi/mu22-qm-carosello-05.jpg"
+      ],
+      "alt": "Carosello di 5 slide su Quinta Muraria, il nuovo album di D.IAsio in uscita il 26 marzo 2027: un teatro dipinto con un muro crepato sul palco, un verso dell’album, i due estratti Spirale di vetro e Venerdì Nero, la data. Immagini create con l’IA.",
+      "ia": true,
+      "didascalia": "Quinta Muraria, il nuovo album di D.IAsio, esce il 26 marzo 2027. Scorri.\n\n«Abbiamo dipinto il cielo / su una quinta di muro.»\n\nPrimo estratto: Spirale di vetro, negli store dal 29 gennaio (pre-save aperto).\nSecondo estratto: Venerdì Nero, già su YouTube.\nTesti sincronizzati con la voce su musica.diasio.ch\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piacciono le storie nere, i romanzi di D. Iasio sono su Amazon Kindle (link in bio).\n\n#QuintaMuraria #RapItaliano #MusicaItaliana #DIAsio #Ticino",
+      "didascalia_fb": "Quinta Muraria, il nuovo album di D.IAsio, esce il 26 marzo 2027. Scorri.\n\n«Abbiamo dipinto il cielo / su una quinta di muro.»\n\nPrimo estratto: Spirale di vetro, negli store dal 29 gennaio 2027. Pre-save: https://share.amuse.io/track/d-iasio-spirale-di-vetro\nSecondo estratto: Venerdì Nero, video su YouTube.\nTesti sincronizzati con la voce: https://musica.diasio.ch\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piacciono le storie nere, Vuoto a rendere è su Amazon Kindle: https://www.amazon.it/dp/B0HM4HFK34\n\n#QuintaMuraria #RapItaliano #RapConscious #MetalItaliano #MusicaItaliana #NuovaMusica #ArtistiEmergenti #DIAsio #Ticino #SvizzeraItaliana #CulturaTicino",
+      "nota": "carosello creato con video-tools/caroselli/carosello.py; approvato da Davide il 18.12.2026"
+    },
+    {
       "id": "cap08-calzini",
       "tipo": "reel",
       "quando": "2026-12-20T20:11",
@@ -354,6 +372,27 @@
       "commento": "Il primo del mese, sul tavolo della cucina: in certe case il conto si fa ancora a mano.",
       "tiktok_canale": "musica",
       "nota": "06.12.2026: TikTok unificato su @d.diasio (decisione di Davide)"
+    },
+    {
+      "id": "mu23-aiutami-carosello",
+      "quando": "2026-12-22T12:41",
+      "segmento": "Carosello · EP Aiutami a fare da solo · 5 brani",
+      "tipo": "carosello",
+      "immagini": [
+        "social/img/nuovi/mu23-aiutami-carosello-01.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-02.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-03.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-04.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-05.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-06.jpg",
+        "social/img/nuovi/mu23-aiutami-carosello-07.jpg"
+      ],
+      "alt": "Carosello di 7 slide sull’EP Aiutami a fare da solo di D.IAsio: un’aula vuota e spoglia, poi una slide per ciascuno dei cinque brani con un oggetto diverso nell’aula e un verso del brano. Immagini create con l’IA.",
+      "ia": true,
+      "didascalia": "Aiutami a fare da solo: il nuovo EP di D.IAsio, cinque brani. Scorri.\n\nPiccoli vandali, Di genitori ignoti, Opera Nazionale, Niente fate, Marchio libero.\n\n«Non ci volevate liberi, ci volevate muti.»\n\nData di uscita in arrivo.\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piace la satira, i romanzi di D. Iasio sono su Amazon Kindle (link in bio).\n\n#RapItaliano #RapConscious #MusicaItaliana #DIAsio #Ticino",
+      "didascalia_fb": "Aiutami a fare da solo: il nuovo EP di D.IAsio, cinque brani. Scorri.\n\nPiccoli vandali, Di genitori ignoti, Opera Nazionale, Niente fate, Marchio libero.\n\n«Non ci volevate liberi, ci volevate muti.»\n\nData di uscita in arrivo.\nTesti di D.IAsio. Musica e immagini create con l’ausilio di strumenti IA.\n\nE se ti piace la satira, Vuoto a rendere è su Amazon Kindle: https://www.amazon.it/dp/B0HM4HFK34\n\n#RapItaliano #RapConscious #MusicaItaliana #NuovaMusica #ArtistiEmergenti #DIAsio #Ticino #SvizzeraItaliana #CulturaTicino #RomanzoSatirico",
+      "nota": "carosello creato con video-tools/caroselli/carosello.py; approvato da Davide il 18.12.2026; sospeso da Davide il 18.12.2026 (EP in attesa)",
+      "sospeso": true
     },
     {
       "id": "cap06-sembra",
