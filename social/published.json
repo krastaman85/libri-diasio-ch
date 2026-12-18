@@ -3395,6 +3395,27 @@
         "link": "https://www.facebook.com/1965520324829274",
         "ora_utc": "2026-12-17T22:10:15+00:00"
       }
+    },
+    "pb8-bug-puntata-8": {
+      "instagram": {
+        "media_id": "18172522204487491",
+        "link": "https://www.instagram.com/p/DhGRhWjGoaf/",
+        "ora_utc": "2026-12-18T17:19:25+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122128282017500199",
+        "link": "https://www.facebook.com/1377129402146055_122128282017500199",
+        "ora_utc": "2026-12-18T17:19:44+00:00",
+        "commento": "errore"
+      }
+    },
+    "pbs8-bug-puntata-8": {
+      "instagram": {
+        "media_id": "18087938030572159",
+        "link": "https://www.instagram.com/stories/_d.iasio_/4055005834417699485",
+        "ora_utc": "2026-12-18T17:19:55+00:00"
+      }
     }
   }
 }
