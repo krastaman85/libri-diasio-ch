@@ -3465,6 +3465,18 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-20T11:02:56+00:00"
       }
+    },
+    "mu22-qm-carosello": {
+      "instagram": {
+        "media_id": "18142190933508699",
+        "link": "https://www.instagram.com/p/DhK0IdNm37A/",
+        "ora_utc": "2026-12-20T11:38:48+00:00"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122128605921500199",
+        "link": "https://www.facebook.com/1377129402146055_122128605921500199",
+        "ora_utc": "2026-12-20T11:39:01+00:00"
+      }
     }
   }
 }
