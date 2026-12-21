@@ -1,5 +1,27 @@
+# libri.diasio.ch: romanzi di D. Iasio. Tutto il sito è pubblico.
+# Motori di ricerca e assistenti IA sono i benvenuti (ricerca, citazioni, risposte).
 User-agent: *
 Allow: /
 Disallow: /privacy/
 Disallow: /grazie/
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: CCBot
+Allow: /
+Disallow: /privacy/
+Disallow: /grazie/
+
 Sitemap: https://libri.diasio.ch/sitemap.xml
