@@ -1,6 +1,6 @@
 # Misure dei post Instagram
 
-Aggiornato: 2026-12-14 21:40 UTC. Post misurati: 146. File scritto da `social/misure.py`: non modificarlo a mano.
+Aggiornato: 2026-12-21 11:43 UTC. Post misurati: 156. File scritto da `social/misure.py`: non modificarlo a mano.
 
 Come leggerlo: **copertura** = account raggiunti; **invii** = condivisioni in privato, il segnale che Instagram dice di pesare di più per arrivare a chi non segue; **visione media** = secondi guardati in media (solo Reel).
 
@@ -14,25 +14,26 @@ Come leggerlo: **copertura** = account raggiunti; **invii** = condivisioni in pr
 | 2026-11-30 | 803 | 123 |
 | 2026-12-07 | 804 | 136 |
 | 2026-12-14 | 797 | 149 |
+| 2026-12-21 | 805 | 155 |
 
 ## Per serie (media a post)
 
 | Serie | Post | Copertura media | Invii / copertura | Salvataggi / copertura | Visione media |
 |---|---|---|---|---|---|
 | Voce narrante | 1 | 141 | 0.0% | 0.0% | 5.1 s |
-| Frase delle 23:10 | 52 | 112 | 0.0% | 0.2% | 4.1 s |
-| ASMR | 3 | 39 | 0.0% | 0.0% | 7.3 s |
+| Frase delle 23:10 | 55 | 111 | 0.0% | 0.2% | 4.1 s |
+| ASMR | 3 | 39 | 0.0% | 0.0% | 7.2 s |
 | Reel dei libri | 13 | 38 | 0.6% | 0.0% | 6.1 s |
 | Altro | 7 | 37 | 0.0% | 0.0% | – |
 | Grafiche Vuoto | 3 | 35 | 0.0% | 0.0% | – |
-| Capsule | 1 | 25 | 0.0% | 0.0% | 2.1 s |
 | Grafiche Bug/Oblio | 10 | 24 | 0.0% | 0.0% | – |
 | Vuoto, lancio | 14 | 24 | 0.3% | 0.0% | 5.9 s |
-| La puntata | 6 | 24 | 0.0% | 0.0% | – |
+| La puntata | 8 | 24 | 0.0% | 0.0% | – |
 | Aritmetica, lancio | 9 | 22 | 0.0% | 0.0% | – |
-| Musica | 13 | 21 | 0.0% | 0.7% | 8.4 s |
-| Moduli ticinesi | 6 | 20 | 0.0% | 0.0% | – |
+| Moduli ticinesi | 6 | 21 | 0.0% | 0.0% | – |
+| Musica | 14 | 21 | 0.0% | 0.7% | 8.4 s |
 | Reel Vuoto | 8 | 20 | 0.0% | 0.0% | 5.0 s |
+| Capsule | 5 | 7 | 0.0% | 0.0% | 3.4 s |
 
 ## Capsule e rubrica a confronto
 
@@ -40,15 +41,15 @@ Il segnale da far crescere sono gli invii (decisione del 12/12/2026): soglia del
 
 | Serie | Post | Copertura media | Invii / copertura | Salvataggi / copertura | Visione media |
 |---|---|---|---|---|---|
-| Frase delle 23:10 | 52 | 112 | 0.0% | 0.2% | 4.1 s |
-| Capsule | 1 | 25 | 0.0% | 0.0% | 2.1 s |
+| Frase delle 23:10 | 55 | 111 | 0.0% | 0.2% | 4.1 s |
+| Capsule | 5 | 7 | 0.0% | 0.0% | 3.4 s |
 
 ## Per libro
 
 | Libro | Post | Copertura media | Invii / copertura |
 |---|---|---|---|
 | aritmetica | 11 | 27 | 0.0% |
-| bug | 21 | 29 | 0.0% |
+| bug | 23 | 29 | 0.0% |
 | oblio | 10 | 33 | 0.0% |
 | vuoto | 25 | 29 | 0.1% |
 
@@ -65,27 +66,27 @@ Il segnale da far crescere sono gli invii (decisione del 12/12/2026): soglia del
 | q02-cena | reel | 2026-10-24 | 129 | 2 | 0 | 0 | 3.1 s |
 | q13-funerali | reel | 2026-11-04 | 128 | 1 | 0 | 0 | 3.8 s |
 | q16-disco | reel | 2026-11-07 | 128 | 3 | 0 | 0 | 4.0 s |
+| q55-zerbino | reel | 2026-12-19 | 128 | 1 | 0 | 1 | 5.0 s |
 | q12-ansia | reel | 2026-11-03 | 127 | 5 | 0 | 0 | 4.5 s |
 | q35-colesterolo | reel | 2026-11-26 | 127 | 1 | 0 | 0 | 3.7 s |
 | q10-cesoie | reel | 2026-11-01 | 126 | 1 | 0 | 0 | 4.9 s |
 | q33-matrimonio | reel | 2026-11-24 | 126 | 2 | 0 | 0 | 4.1 s |
 | q18-social | reel | 2026-11-09 | 125 | 7 | 0 | 0 | 4.6 s |
-| q09-legge | reel | 2026-10-31 | 124 | 3 | 0 | 0 | 7.4 s |
 
 ## I 10 post con meno copertura (usciti da almeno 3 giorni)
 
 | Post | Tipo | Uscito | Copertura | Like | Invii | Salvati | Visione media |
 |---|---|---|---|---|---|---|---|
+| cap01-rotterdam | reel | 2026-12-16 | 1 | 0 | 0 | 0 | 4.9 s |
+| cap09-pranzo | reel | 2026-12-17 | 3 | 0 | 0 | 0 | 1.5 s |
 | mu5-vn-annuncio | carosello | 2026-11-17 | 11 | 2 | 0 | 0 | – |
 | mu10-vn-vigilia | reel | 2026-11-26 | 13 | 1 | 0 | 1 | 9.7 s |
 | vl3-vuoto-regia | reel | 2026-10-29 | 13 | 0 | 0 | 0 | 4.2 s |
 | r06-oblio-igiene | reel | 2026-11-14 | 14 | 2 | 0 | 0 | 4.9 s |
-| mu15-qm-album | carosello | 2026-12-05 | 16 | 1 | 0 | 0 | – |
 | mu11-vn-oggi | reel | 2026-11-27 | 16 | 1 | 0 | 0 | 6.6 s |
 | asmr1-vuoto-fazzoletto | reel | 2026-11-18 | 16 | 1 | 0 | 0 | 10.8 s |
 | vl7-vuoto-decoro | reel | 2026-11-05 | 16 | 2 | 0 | 0 | 8.7 s |
 | vl4-vuoto-algoritmo | reel | 2026-10-30 | 16 | 1 | 0 | 0 | 6.5 s |
-| n18-oblio-dove-leggi | immagine | 2026-10-21 | 16 | 2 | 0 | 0 | – |
 
 ## Post non letti
 
@@ -184,3 +185,8 @@ Il segnale da far crescere sono gli invii (decisione del 12/12/2026): soglia del
 - q51-avvocati: Facebook non letto
 - q52-ceresio: Facebook non letto
 - r08-oblio-listino: Facebook non letto
+- q53-verbi: Facebook non letto
+- r18-bug-note-rilascio: Facebook non letto
+- q54-diffidenza: Facebook non letto
+- asmr5-vuoto-timbro: Facebook non letto
+- q55-zerbino: Facebook non letto
