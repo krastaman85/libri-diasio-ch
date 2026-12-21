@@ -48,6 +48,7 @@ Estratti gratuiti in `download/` (PDF ed EPUB, sotto il 10% del libro come vuole
 - Rubrica 23:10: q51-q80, martedì/giovedì/sabato (pause il 28.1 e dal 15 al 27.2.2027); Storie della frase solo fino al 13.12; prova «Mandala a chi…» a gennaio.
 - Capsule: cap07, cap01, cap09, cap04, cap08, cap06, cap02, cap03 dal 13 al 29.12 (Trial Reel, audio «Listino di Natale»); cap05 e cap10 le pubblica Davide dall'app con audio di tendenza (prova A/B).
 - Solo Facebook: 16 Reel dei libri dal 14.12 al 23.1.2027.
+- Quinta Muraria «Dalla platea» (aggiunti il 21.12.2026): mu24 Cielo dipinto 7.1, mu25 Venerdì Nero 12.1, mu26 Quelli che non hanno voglia 15.1, mu27 Infarto dell'Anima 19.1, mu28 Spirale di vetro 26.1 (pre-save), mu29 Sipario 3.2.2027; Instagram+Facebook in fascia serale, stesso giorno TikTok @d.diasio e YouTube Shorts (mu24t-mu29t). Le due Storie video (Infarto, Sipario) le pubblica Davide dall'app: `publish.py` pubblica solo Storie JPEG.
 - Altri: pb7, pb8 (+ Storie), vn1, vn4, qr12-frasi-dicembre (29.12), sx1, d09-buon-anno; TikTok tsu07-tsu13, tasmr7-8, tvn4, mu16t-mu21t.
 - Controlli programmati in sessione: 13.12 sera (prima capsula: `trial_params` accettato?), 21.12 (prime 4 capsule), 4.1.2027 (bilancio di dicembre).
 
