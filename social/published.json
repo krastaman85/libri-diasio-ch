@@ -3492,6 +3492,20 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-21T11:38:24+00:00"
       }
+    },
+    "vn1-vuoto-wifi": {
+      "instagram": {
+        "media_id": "18125765819059313",
+        "link": "https://www.instagram.com/reel/DhOCFjPsrjN/",
+        "ora_utc": "2026-12-21T17:38:50+00:00",
+        "commento": "scritto"
+      },
+      "facebook": {
+        "post_id": "1709763043850392",
+        "link": "https://www.facebook.com/1709763043850392",
+        "ora_utc": "2026-12-21T17:38:57+00:00",
+        "commento": "errore"
+      }
     }
   }
 }
