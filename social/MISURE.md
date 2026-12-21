@@ -1,6 +1,6 @@
 # Misure dei post Instagram
 
-Aggiornato: 2026-12-21 11:43 UTC. Post misurati: 156. File scritto da `social/misure.py`: non modificarlo a mano.
+Aggiornato: 2026-12-21 12:22 UTC. Post misurati: 156. File scritto da `social/misure.py`: non modificarlo a mano.
 
 Come leggerlo: **copertura** = account raggiunti; **invii** = condivisioni in privato, il segnale che Instagram dice di pesare di più per arrivare a chi non segue; **visione media** = secondi guardati in media (solo Reel).
 
@@ -14,7 +14,7 @@ Come leggerlo: **copertura** = account raggiunti; **invii** = condivisioni in pr
 | 2026-11-30 | 803 | 123 |
 | 2026-12-07 | 804 | 136 |
 | 2026-12-14 | 797 | 149 |
-| 2026-12-21 | 805 | 155 |
+| 2026-12-21 | 804 | 155 |
 
 ## Per serie (media a post)
 
