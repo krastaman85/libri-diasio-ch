@@ -19,7 +19,7 @@
   "cap01-rotterdam": {
     "uscito": "2026-12-16T18:48:19+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-23T12:31:13+00:00",
+    "letto": "2026-12-24T12:40:00+00:00",
     "link": "https://www.instagram.com/reel/DhBSEV6v-6A/",
     "reach": 1,
     "shares": 0,
@@ -30,13 +30,13 @@
     "ig_reels_avg_watch_time": 4916,
     "reels_skip_rate": 0,
     "invii_su_copertura": 0.0,
-    "decisione": "in osservazione",
-    "chiuso": false
+    "decisione": "scarta",
+    "chiuso": true
   },
   "cap09-pranzo": {
     "uscito": "2026-12-17T18:28:30+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-23T12:31:13+00:00",
+    "letto": "2026-12-24T12:40:00+00:00",
     "link": "https://www.instagram.com/reel/DhD0k_ShkCI/",
     "reach": 3,
     "shares": 0,
@@ -53,7 +53,7 @@
   "cap04-engagement": {
     "uscito": "2026-12-19T16:24:18+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-23T12:31:13+00:00",
+    "letto": "2026-12-24T12:40:00+00:00",
     "link": "https://www.instagram.com/reel/DhIv9sOh8-v/",
     "reach": 2,
     "shares": 0,
@@ -70,7 +70,7 @@
   "cap08-calzini": {
     "uscito": "2026-12-20T19:14:40+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-23T12:31:13+00:00",
+    "letto": "2026-12-24T12:40:00+00:00",
     "link": "https://www.instagram.com/reel/DhLoRy1BnvO/",
     "reach": 4,
     "shares": 0,
@@ -87,7 +87,7 @@
   "cap06-sembra": {
     "uscito": "2026-12-22T18:33:48+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-23T12:31:13+00:00",
+    "letto": "2026-12-24T12:40:00+00:00",
     "link": "https://www.instagram.com/reel/DhQtLEyhOHD/",
     "invii_su_copertura": null,
     "decisione": "in attesa",
