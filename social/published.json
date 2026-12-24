@@ -3539,6 +3539,14 @@
         "ora_utc": "2026-12-23T18:43:55+00:00",
         "commento": "scritto"
       }
+    },
+    "tsu10-sala-ulivo-orelli": {
+      "tiktok": {
+        "buffer_post_id": "6b2ce25ab187c1e57cae7189",
+        "dueAt": "2026-12-25T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-24T09:14:00+00:00"
+      }
     }
   }
 }
