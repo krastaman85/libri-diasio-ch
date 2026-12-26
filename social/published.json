@@ -3580,6 +3580,13 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-25T08:09:56+00:00"
       }
+    },
+    "r19-oblio-brescia": {
+      "facebook": {
+        "post_id": "1900027911003251",
+        "link": "https://www.facebook.com/1900027911003251",
+        "ora_utc": "2026-12-26T11:33:15+00:00"
+      }
     }
   }
 }
