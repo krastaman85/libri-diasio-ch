@@ -3599,6 +3599,14 @@
         "link": "https://www.facebook.com/3043374709373842",
         "ora_utc": "2026-12-26T22:10:12+00:00"
       }
+    },
+    "tsu11-sala-ulivo-pagato": {
+      "tiktok": {
+        "buffer_post_id": "6b3241fec2d107f9035ffb99",
+        "dueAt": "2026-12-29T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-28T11:03:23+00:00"
+      }
     }
   }
 }
