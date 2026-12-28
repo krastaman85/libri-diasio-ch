@@ -3607,6 +3607,13 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-28T11:03:23+00:00"
       }
+    },
+    "r16-bug-silenzio": {
+      "facebook": {
+        "post_id": "2117581575564171",
+        "link": "https://www.facebook.com/2117581575564171",
+        "ora_utc": "2026-12-28T11:43:08+00:00"
+      }
     }
   }
 }
