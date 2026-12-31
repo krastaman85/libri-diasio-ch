@@ -3660,6 +3660,14 @@
         "ora_utc": "2026-12-30T18:33:50+00:00",
         "commento": "scritto"
       }
+    },
+    "tsu12-sala-ulivo-listino": {
+      "tiktok": {
+        "buffer_post_id": "6b362f05897ea290660183f7",
+        "dueAt": "2027-01-01T20:05:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2026-12-31T10:31:31+00:00"
+      }
     }
   }
 }
