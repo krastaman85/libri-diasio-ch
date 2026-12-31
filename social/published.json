@@ -3668,6 +3668,18 @@
         "modo": "customScheduled",
         "ora_utc": "2026-12-31T10:31:31+00:00"
       }
+    },
+    "d09-buon-anno": {
+      "instagram": {
+        "media_id": "18120112133175290",
+        "link": "https://www.instagram.com/p/Dhn44hBlI_u/",
+        "ora_utc": "2026-12-31T18:38:16+00:00"
+      },
+      "facebook": {
+        "post_id": "1377129402146055_122130998163500199",
+        "link": "https://www.facebook.com/1377129402146055_122130998163500199",
+        "ora_utc": "2026-12-31T18:38:21+00:00"
+      }
     }
   }
 }
