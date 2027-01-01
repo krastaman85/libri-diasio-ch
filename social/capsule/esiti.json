@@ -104,7 +104,7 @@
   "cap02-affitto": {
     "uscito": "2026-12-24T18:18:45+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-31T13:18:55+00:00",
+    "letto": "2027-01-01T13:50:20+00:00",
     "link": "https://www.instagram.com/reel/DhV1CADTnEQ/",
     "reach": 124,
     "shares": 0,
@@ -115,16 +115,24 @@
     "ig_reels_avg_watch_time": 3741,
     "reels_skip_rate": 56.5,
     "invii_su_copertura": 0.0,
-    "decisione": "in osservazione",
-    "chiuso": false
+    "decisione": "scarta",
+    "chiuso": true
   },
   "cap03-procedura": {
     "uscito": "2026-12-29T18:34:07+00:00",
     "audio": "MusicAI con licenza",
-    "letto": "2026-12-31T13:18:55+00:00",
+    "letto": "2027-01-01T13:50:20+00:00",
     "link": "https://www.instagram.com/reel/DhiuxyIpA7U/",
-    "invii_su_copertura": null,
-    "decisione": "in attesa",
+    "reach": 4,
+    "shares": 0,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0,
+    "views": 5,
+    "ig_reels_avg_watch_time": 2551,
+    "reels_skip_rate": 75,
+    "invii_su_copertura": 0.0,
+    "decisione": "in osservazione",
     "chiuso": false
   }
 }
