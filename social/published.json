@@ -3692,6 +3692,14 @@
         "link": "https://www.facebook.com/2599804013831961",
         "ora_utc": "2026-12-31T22:10:12+00:00"
       }
+    },
+    "mu18t-qm-maestro": {
+      "tiktok": {
+        "buffer_post_id": "6b38ac344ded4d9c91648546",
+        "dueAt": "2027-01-03T19:35:00.000Z",
+        "modo": "customScheduled",
+        "ora_utc": "2027-01-02T07:50:09+00:00"
+      }
     }
   }
 }
