@@ -1,6 +1,6 @@
 # Esiti delle Capsule Dark-Social
 
-Aggiornato: 2027-01-01 13:50 UTC. File scritto da `social/capsule/ciclo.py`: non modificarlo a mano.
+Aggiornato: 2027-01-02 12:28 UTC. File scritto da `social/capsule/ciclo.py`: non modificarlo a mano.
 
 Rapporto = invii in privato / account raggiunti × 100. Soglie: sotto 0,5% scarta · 0,5-1% rifai l'aggancio · 1-2% ottimizza · sopra 2% serializza. Sotto 150 account raggiunti il rapporto non è affidabile e la capsula resta in osservazione fino a 7 giorni.
 
